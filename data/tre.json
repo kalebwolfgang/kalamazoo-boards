@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01",
+  "last_updated": "2026-12-02",
   "metadata": {
     "time": "02:00 PM – 03:00 PM",
     "location": "City of Kalamazoo Stockbridge Facility, 415 E Stockbridge Ave"
@@ -12,6 +12,13 @@
     }
   ],
   "meetings": [
+    {
+      "date": "2026-12-01",
+      "display": "Tuesday, December 1, 2026",
+      "isCancelled": true,
+      "cancelNote": "Not on the city's list of past meeting dates",
+      "link_label": "Cancelled"
+    },
     {
       "date": "2026-11-05",
       "display": "Thursday, November 5, 2026",
@@ -71,20 +78,6 @@
     {
       "date": "2026-05-05",
       "display": "May 5, 2026"
-    }
-  ],
-  "removed_meetings": [
-    {
-      "date": "2026-12-01",
-      "display": "Tuesday, December 1, 2026",
-      "from": "upcoming",
-      "removedOn": "2026-10-16",
-      "reason": "Missing from the city calendar while a later meeting is still listed; no notice explains it.",
-      "record": {
-        "date": "2026-12-01",
-        "display": "Tuesday, December 1, 2026",
-        "time": "02:00 PM – 04:00 PM"
-      }
     }
   ]
 }
