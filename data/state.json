@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-02T18:42:47.521215-05:00",
-  "totalMeetings": 648,
+  "timestamp": "2026-12-03T11:24:03.922089-05:00",
+  "totalMeetings": 650,
   "byBoard": {
     "crb": {
       "meetings": 28
@@ -39,7 +39,7 @@
       "meetings": 31
     },
     "pc": {
-      "meetings": 59
+      "meetings": 60
     },
     "zba": {
       "meetings": 61
@@ -57,7 +57,7 @@
       "meetings": 1
     },
     "ric": {
-      "meetings": 2
+      "meetings": 3
     },
     "kmga": {
       "meetings": 8

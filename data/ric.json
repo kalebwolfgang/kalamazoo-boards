@@ -1,17 +1,21 @@
 {
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-03",
   "metadata": {
     "time": "11:00 AM – 12:00 PM",
     "location": "W.E. Upjohn, 300 S Westnedge Ave"
   },
-  "upcoming_meetings": [
+  "upcoming_meetings": [],
+  "meetings": [
     {
       "date": "2026-12-02",
       "display": "Wednesday, December 2, 2026",
-      "time": "11:00 AM – 12:00 PM"
-    }
-  ],
-  "meetings": [
+      "minutes_url": null,
+      "agenda_url": null,
+      "location": null,
+      "scrapedAt": "2026-12-03T16:23:48.930182+00:00",
+      "sourceUrl": "https://www.kalamazoocity.org/Government/Boards-Commissions/Retirement-Investment-Committee-Perpetual-Care-Investment-Committee",
+      "link_label": "No documents posted"
+    },
     {
       "date": "2026-08-26",
       "display": "August 26, 2026"

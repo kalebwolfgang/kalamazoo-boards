@@ -1,7 +1,7 @@
 BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//City of Kalamazoo Boards & Commissions//EN
-X-WR-CALNAME:Investment Committee of the Retirement System
+X-WR-CALNAME:Board of Review for Assessments
 X-WR-CALDESC:Public meetings of all City of Kalamazoo boards and commissions
 BEGIN:VTIMEZONE
 TZID:America/Detroit
@@ -21,10 +21,10 @@ RRULE:FREQ=YEARLY;BYDAY=1SU;BYMONTH=11
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:RIC-2026-12-02@kalamazoocity-boards
-DTSTART;TZID=America/Detroit:20261202T110000
-DTEND;TZID=America/Detroit:20261202T120000
-SUMMARY:Investment Committee of the Retirement System — City of Kalamazoo
-LOCATION:W.E. Upjohn, 300 S Westnedge Ave
+UID:BOR-2026-12-16@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20261216T090000
+DTEND;TZID=America/Detroit:20261216T110000
+SUMMARY:Board of Review for Assessments — City of Kalamazoo
+LOCATION:City Hall, 241 W South St
 END:VEVENT
 END:VCALENDAR

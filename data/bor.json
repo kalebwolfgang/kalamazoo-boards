@@ -1,11 +1,17 @@
 {
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-03",
   "metadata": {
     "time": "TBD",
     "location": "City Hall, 241 W South St",
     "meetingScheduleNote": "Seasonal — March hearings, July and December corrections"
   },
-  "upcoming_meetings": [],
+  "upcoming_meetings": [
+    {
+      "date": "2026-12-16",
+      "display": "Wednesday, December 16, 2026",
+      "time": "9:00 AM"
+    }
+  ],
   "meetings": [
     {
       "date": "2026-07-22",

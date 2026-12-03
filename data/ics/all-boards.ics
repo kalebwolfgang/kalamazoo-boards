@@ -21,28 +21,6 @@ RRULE:FREQ=YEARLY;BYDAY=1SU;BYMONTH=11
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:CRB-2026-12-02@kalamazoocity-boards
-DTSTART;TZID=America/Detroit:20261202T170000
-DTEND;TZID=America/Detroit:20261202T190000
-SUMMARY:Civil Rights Board — City of Kalamazoo
-LOCATION:Crosstown Community Room, Second Floor, 150 E Crosstown Pkwy
-END:VEVENT
-BEGIN:VEVENT
-UID:HPC-2026-12-02@kalamazoocity-boards
-STATUS:CANCELLED
-DTSTART;TZID=America/Detroit:20261202T180000
-DTEND;TZID=America/Detroit:20261202T200000
-SUMMARY:Historic Preservation Commission — City of Kalamazoo
-LOCATION:City Hall, 241 W South St
-END:VEVENT
-BEGIN:VEVENT
-UID:RIC-2026-12-02@kalamazoocity-boards
-DTSTART;TZID=America/Detroit:20261202T110000
-DTEND;TZID=America/Detroit:20261202T120000
-SUMMARY:Investment Committee of the Retirement System — City of Kalamazoo
-LOCATION:W.E. Upjohn, 300 S Westnedge Ave
-END:VEVENT
-BEGIN:VEVENT
 UID:PC-2026-12-03@kalamazoocity-boards
 DTSTART;TZID=America/Detroit:20261203T190000
 DTEND;TZID=America/Detroit:20261203T210000
@@ -104,6 +82,13 @@ DTSTART;TZID=America/Detroit:20261216T163000
 DTEND;TZID=America/Detroit:20261216T183000
 SUMMARY:Environmental Concerns Committee — City of Kalamazoo
 LOCATION:City Commission Chambers, City Hall Second Floor, 241 W South St
+END:VEVENT
+BEGIN:VEVENT
+UID:BOR-2026-12-16@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20261216T090000
+DTEND;TZID=America/Detroit:20261216T110000
+SUMMARY:Board of Review for Assessments — City of Kalamazoo
+LOCATION:City Hall, 241 W South St
 END:VEVENT
 BEGIN:VEVENT
 UID:BRA-2026-12-17@kalamazoocity-boards
