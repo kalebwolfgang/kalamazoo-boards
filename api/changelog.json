@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-02T23:42:47.965205+00:00",
-  "runId": "f56264ad",
+  "timestamp": "2026-12-03T16:24:04.202619+00:00",
+  "runId": "0d121fac",
   "validationPassed": true,
   "changes": [
     {
       "board": "crb",
       "meetings": 28,
-      "upcoming": 1
+      "upcoming": 0
     },
     {
       "board": "bra",
@@ -65,7 +65,7 @@
     },
     {
       "board": "pc",
-      "meetings": 59,
+      "meetings": 60,
       "upcoming": 2
     },
     {
@@ -91,12 +91,12 @@
     {
       "board": "bor",
       "meetings": 1,
-      "upcoming": 0
+      "upcoming": 1
     },
     {
       "board": "ric",
-      "meetings": 2,
-      "upcoming": 1
+      "meetings": 3,
+      "upcoming": 0
     },
     {
       "board": "kmga",
