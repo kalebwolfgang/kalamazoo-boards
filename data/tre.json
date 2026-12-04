@@ -1,17 +1,21 @@
 {
-  "last_updated": "2026-12-03",
+  "last_updated": "2026-12-04",
   "metadata": {
-    "time": "02:00 PM – 03:00 PM",
+    "time": "2:00 PM – 4:00 PM",
     "location": "City of Kalamazoo Stockbridge Facility, 415 E Stockbridge Ave"
   },
-  "upcoming_meetings": [
+  "upcoming_meetings": [],
+  "meetings": [
     {
       "date": "2026-12-03",
       "display": "Thursday, December 3, 2026",
-      "time": "02:00 PM – 03:00 PM"
-    }
-  ],
-  "meetings": [
+      "minutes_url": null,
+      "agenda_url": null,
+      "location": null,
+      "scrapedAt": "2026-12-04T02:46:38.676772+00:00",
+      "sourceUrl": "https://www.kalamazoocity.org/Government/Boards-Commissions/Tree-Committee",
+      "link_label": "No documents posted"
+    },
     {
       "date": "2026-12-01",
       "display": "Tuesday, December 1, 2026",

@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-03T16:24:24.819667+00:00",
-  "runId": "05e6fde8",
+  "timestamp": "2026-12-04T02:46:53.921845+00:00",
+  "runId": "60907f98",
   "validationPassed": true,
   "changes": [
     {
@@ -66,7 +66,7 @@
     {
       "board": "pc",
       "meetings": 60,
-      "upcoming": 2
+      "upcoming": 1
     },
     {
       "board": "zba",
@@ -105,8 +105,8 @@
     },
     {
       "board": "tre",
-      "meetings": 9,
-      "upcoming": 1
+      "meetings": 10,
+      "upcoming": 0
     },
     {
       "board": "bba",
