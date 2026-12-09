@@ -1,6 +1,36 @@
 {
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-09",
   "notices": [
+    {
+      "url": "/Government/Boards-Commissions/Special-Meeting-Notices/Building-Authority-Special-Meeting-on-December-9",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "stillPosted": true,
+      "text": "Building Authority Special Meeting on December 9 The Building Authority for the City of Kalamazoo will meet on Wednesday, December 09, 2026 at 8:30am. in the Third Floor Conference Room on the third floor of City Hall, located at 241 W. South Street. The purpose of the meeting is to review the Fireworks Application for New Year’s Fest.",
+      "boards": [],
+      "actions": [
+        {
+          "action": "special",
+          "date": "2026-12-09",
+          "time": "8:30AM",
+          "location": null
+        }
+      ]
+    },
+    {
+      "url": "/Government/Boards-Commissions/Special-Meeting-Notices/December-14-Committee-of-the-Whole-Cancelled",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "stillPosted": true,
+      "text": "December 14 Committee of the Whole Cancelled The Kalamazoo City Commission / Committee of the Whole Meeting scheduled for Monday, December 14, 2026, at 5:00 PM in the City Commission Chambers, has been CANCELLED due to the lack of agenda items.",
+      "boards": [],
+      "actions": [
+        {
+          "action": "cancelled",
+          "date": "2026-12-14"
+        }
+      ]
+    },
     {
       "url": "/Government/Boards-Commissions/Special-Meeting-Notices/Historic-Preservation-Commission-December-Meeting-Cancelled",
       "first_seen": "2026-12-02",
@@ -21,7 +51,7 @@
       "url": "/Government/Boards-Commissions/Special-Meeting-Notices/Civil-Rights-Board-Rescheduled-Meeting",
       "first_seen": "2026-11-25",
       "last_seen": "2026-12-08",
-      "stillPosted": true,
+      "stillPosted": false,
       "text": "Civil Rights Board Rescheduled Meeting The meeting of the Civil Rights Board scheduled for Wednesday, December 2, 2026, at 5:00 p.m. in the City Commission Chambers at City Hall, 241 W. South Street, has been RESCHEDULED to meet on Wednesday, December 2, 2026 at 5:00 p.m. in the Crosstown Community Room, 2nd floor, 150 E. Crosstown Pkwy, Kalamazoo, MI 49001.",
       "boards": [
         "CRB"
@@ -105,7 +135,7 @@
     {
       "url": "/Government/Boards-Commissions/Special-Meeting-Notices/CDAAC-October-Meeting-Rescheduled-to-December-10",
       "first_seen": "2026-10-30",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "stillPosted": true,
       "text": "CDAAC October Meeting Rescheduled to December 10 The Community Development Act Advisory Committee will meet in special session on Thursday, December 10, 2026, at 5:30 p.m. This meeting will take place in Community Room at City Hall, 241 W. South Street. The purpose of the meeting is Have deliberations over interviews completed from the last scheduled meeting.",
       "boards": [
@@ -155,7 +185,7 @@
     {
       "url": "/Government/Boards-Commissions/Special-Meeting-Notices/Tree-Committee-Reschedules-Meetings-to-Thursdays",
       "first_seen": "2026-10-16",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "stillPosted": true,
       "text": "Tree Committee Reschedules Meetings to Thursdays The Tree Committee has RESCHEDULED its regular meetings to meet on Thursdays.",
       "boards": [

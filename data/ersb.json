@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-09",
   "metadata": {
     "time": "08:00 AM – 09:00 AM",
     "location": "City Hall, 241 W South St"
@@ -12,6 +12,20 @@
     }
   ],
   "meetings": [
+    {
+      "date": "2026-12-09",
+      "display": "December 9, 2026",
+      "event_id": 2599,
+      "url": "https://kalamazoomi.portal.civicclerk.com/event/2599/overview",
+      "link_label": "Meeting Record",
+      "isCancelled": false,
+      "minutes_url": null,
+      "agenda_url": null,
+      "location": null,
+      "sourceUrl": "https://kalamazoomi.portal.civicclerk.com/event/2599/overview",
+      "scrapedAt": "2026-12-09T00:35:51.226609+00:00",
+      "meeting_type": "Employees Retirement System Board of Trustees (Pension Board)"
+    },
     {
       "date": "2026-09-02",
       "display": "September 2, 2026",

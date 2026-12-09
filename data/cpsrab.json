@@ -1,15 +1,10 @@
 {
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-09",
   "metadata": {
     "time": "06:00 PM – 08:00 PM",
     "location": "City Commission Chambers, City Hall Second Floor, 241 W South St"
   },
   "upcoming_meetings": [
-    {
-      "date": "2026-12-08",
-      "display": "Tuesday, December 8, 2026",
-      "time": "06:00 PM – 08:00 PM"
-    },
     {
       "date": "2027-01-12",
       "display": "Tuesday, January 12, 2027",
@@ -24,7 +19,8 @@
     {
       "date": "2027-03-09",
       "display": "Tuesday, March 9, 2027",
-      "time": "06:00 PM – 08:00 PM"
+      "time": "06:00 PM – 08:00 PM",
+      "notOnCityCalendar": true
     },
     {
       "date": "2027-04-13",
@@ -35,9 +31,24 @@
       "date": "2027-05-11",
       "display": "Tuesday, May 11, 2027",
       "time": "06:00 PM – 08:00 PM"
+    },
+    {
+      "date": "2027-06-08",
+      "display": "Tuesday, June 8, 2027",
+      "time": "06:00 PM – 08:00 PM"
     }
   ],
   "meetings": [
+    {
+      "date": "2026-12-08",
+      "display": "Tuesday, December 8, 2026",
+      "minutes_url": null,
+      "agenda_url": null,
+      "location": null,
+      "scrapedAt": "2026-12-09T00:35:49.699279+00:00",
+      "sourceUrl": "https://www.kalamazoocity.org/Government/Boards-Commissions/Citizens-Public-Safety-Review-and-Appeal-Board-CPSRAB",
+      "link_label": "No documents posted"
+    },
     {
       "date": "2026-11-10",
       "display": "Tuesday, November 10, 2026",
@@ -485,6 +496,13 @@
     }
   ],
   "recordings": [
+    {
+      "date": "2026-12-08",
+      "display": "December 8, 2026",
+      "youtube_id": "vSFP3jh679o",
+      "youtube_url": "https://www.youtube.com/watch?v=vSFP3jh679o",
+      "title": "December 8, 2026 Citizens Public Safety Review and Appeal Board"
+    },
     {
       "date": "2026-11-10",
       "display": "November 10, 2026",
