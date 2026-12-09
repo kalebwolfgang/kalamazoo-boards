@@ -1,22 +1,6 @@
 {
-  "lastUpdated": "2026-12-08",
+  "lastUpdated": "2026-12-09",
   "meetings": [
-    {
-      "date": "2026-12-08",
-      "display": "Tuesday, December 8, 2026",
-      "time": "06:00 PM – 08:00 PM",
-      "location": "City Commission Chambers, City Hall Second Floor, 241 W South St",
-      "abbr": "CPSRAB",
-      "name": "Citizens Public Safety Review and Appeal Board"
-    },
-    {
-      "date": "2026-12-08",
-      "display": "Tuesday, December 8, 2026",
-      "time": "05:30 PM – 07:30 PM",
-      "location": "Community Room, Mayors' Riverfront Park",
-      "abbr": "PRAB",
-      "name": "Parks and Recreation Advisory Board"
-    },
     {
       "date": "2026-12-09",
       "display": "Wednesday, December 9, 2026",
@@ -169,7 +153,8 @@
       "time": "06:00 PM – 08:00 PM",
       "location": "City Commission Chambers, City Hall Second Floor, 241 W South St",
       "abbr": "CPSRAB",
-      "name": "Citizens Public Safety Review and Appeal Board"
+      "name": "Citizens Public Safety Review and Appeal Board",
+      "notOnCityCalendar": true
     },
     {
       "date": "2027-04-13",
@@ -182,6 +167,14 @@
     {
       "date": "2027-05-11",
       "display": "Tuesday, May 11, 2027",
+      "time": "06:00 PM – 08:00 PM",
+      "location": "City Commission Chambers, City Hall Second Floor, 241 W South St",
+      "abbr": "CPSRAB",
+      "name": "Citizens Public Safety Review and Appeal Board"
+    },
+    {
+      "date": "2027-06-08",
+      "display": "Tuesday, June 8, 2027",
       "time": "06:00 PM – 08:00 PM",
       "location": "City Commission Chambers, City Hall Second Floor, 241 W South St",
       "abbr": "CPSRAB",

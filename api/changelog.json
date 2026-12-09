@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-08T12:43:32.812349+00:00",
-  "runId": "a8b648f6",
+  "timestamp": "2026-12-09T00:36:06.490633+00:00",
+  "runId": "2ea9b880",
   "validationPassed": true,
   "changes": [
     {
@@ -15,7 +15,7 @@
     },
     {
       "board": "cpsrab",
-      "meetings": 52,
+      "meetings": 53,
       "upcoming": 6
     },
     {
@@ -75,13 +75,13 @@
     },
     {
       "board": "ersb",
-      "meetings": 12,
+      "meetings": 13,
       "upcoming": 1
     },
     {
       "board": "prab",
-      "meetings": 7,
-      "upcoming": 1
+      "meetings": 8,
+      "upcoming": 0
     },
     {
       "board": "trb",
