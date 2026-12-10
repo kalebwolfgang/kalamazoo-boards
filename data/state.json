@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-09T09:06:12.001419-05:00",
-  "totalMeetings": 654,
+  "timestamp": "2026-12-09T23:58:42.366381-05:00",
+  "totalMeetings": 655,
   "byBoard": {
     "crb": {
       "meetings": 28
@@ -42,7 +42,7 @@
       "meetings": 60
     },
     "zba": {
-      "meetings": 61
+      "meetings": 62
     },
     "ersb": {
       "meetings": 13
