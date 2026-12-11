@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-11",
   "metadata": {
     "time": "06:00 PM – 07:00 PM",
     "location": "Northside Association for Community Development, 612 N Park St"
@@ -32,9 +32,9 @@
       "display": "October 15, 2026",
       "event_id": 2719,
       "url": "https://kalamazoomi.portal.civicclerk.com/event/2719/files/agenda/5502",
-      "link_label": "Agenda",
+      "link_label": "Agenda & Minutes",
       "isCancelled": false,
-      "minutes_url": null,
+      "minutes_url": "https://kalamazoomi.portal.civicclerk.com/event/2719/files/agenda/5693",
       "agenda_url": "https://kalamazoomi.portal.civicclerk.com/event/2719/files/agenda/5502",
       "location": null,
       "sourceUrl": "https://kalamazoomi.portal.civicclerk.com/event/2719/overview",

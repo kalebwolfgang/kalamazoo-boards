@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-10T16:16:23.789319+00:00",
-  "runId": "a929826e",
+  "timestamp": "2026-12-11T07:02:08.965941+00:00",
+  "runId": "2d1121cf",
   "validationPassed": true,
   "changes": [
     {
@@ -71,7 +71,7 @@
     {
       "board": "zba",
       "meetings": 62,
-      "upcoming": 2
+      "upcoming": 1
     },
     {
       "board": "ersb",
@@ -115,8 +115,8 @@
     },
     {
       "board": "cdaac",
-      "meetings": 4,
-      "upcoming": 1
+      "meetings": 5,
+      "upcoming": 0
     },
     {
       "board": "ncbda",

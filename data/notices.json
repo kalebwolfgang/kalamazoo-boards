@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-11",
   "notices": [
     {
       "url": "/Government/Boards-Commissions/Special-Meeting-Notices/FFE-Audit-Subcommittee-December-14-Meeting-Cancelled",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "stillPosted": true,
       "text": "FFE Audit Subcommittee December 14 Meeting Cancelled The meeting of the Foundation for Excellence - Audit Subcommittee scheduled for Monday, December 14, 2026 at 2:00 p.m. in Community Room at City Hall, 241 W. South Street, has been CANCELLED due to the lack of agenda items.",
       "boards": [],
@@ -19,7 +19,7 @@
       "url": "/Government/Boards-Commissions/Special-Meeting-Notices/Building-Authority-Special-Meeting-on-December-9",
       "first_seen": "2026-12-09",
       "last_seen": "2026-12-10",
-      "stillPosted": true,
+      "stillPosted": false,
       "text": "Building Authority Special Meeting on December 9 The Building Authority for the City of Kalamazoo will meet on Wednesday, December 09, 2026 at 8:30am. in the Third Floor Conference Room on the third floor of City Hall, located at 241 W. South Street. The purpose of the meeting is to review the Fireworks Application for New Year’s Fest.",
       "boards": [],
       "actions": [
@@ -34,7 +34,7 @@
     {
       "url": "/Government/Boards-Commissions/Special-Meeting-Notices/December-14-Committee-of-the-Whole-Cancelled",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "stillPosted": true,
       "text": "December 14 Committee of the Whole Cancelled The Kalamazoo City Commission / Committee of the Whole Meeting scheduled for Monday, December 14, 2026, at 5:00 PM in the City Commission Chambers, has been CANCELLED due to the lack of agenda items.",
       "boards": [],
@@ -150,7 +150,7 @@
       "url": "/Government/Boards-Commissions/Special-Meeting-Notices/CDAAC-October-Meeting-Rescheduled-to-December-10",
       "first_seen": "2026-10-30",
       "last_seen": "2026-12-10",
-      "stillPosted": true,
+      "stillPosted": false,
       "text": "CDAAC October Meeting Rescheduled to December 10 The Community Development Act Advisory Committee will meet in special session on Thursday, December 10, 2026, at 5:30 p.m. This meeting will take place in Community Room at City Hall, 241 W. South Street. The purpose of the meeting is Have deliberations over interviews completed from the last scheduled meeting.",
       "boards": [
         "CDAAC"
@@ -199,7 +199,7 @@
     {
       "url": "/Government/Boards-Commissions/Special-Meeting-Notices/Tree-Committee-Reschedules-Meetings-to-Thursdays",
       "first_seen": "2026-10-16",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "stillPosted": true,
       "text": "Tree Committee Reschedules Meetings to Thursdays The Tree Committee has RESCHEDULED its regular meetings to meet on Thursdays.",
       "boards": [

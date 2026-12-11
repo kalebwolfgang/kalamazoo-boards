@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-10T11:16:01.665700-05:00",
-  "totalMeetings": 655,
+  "timestamp": "2026-12-11T02:02:08.594956-05:00",
+  "totalMeetings": 656,
   "byBoard": {
     "crb": {
       "meetings": 28
@@ -69,7 +69,7 @@
       "meetings": 8
     },
     "cdaac": {
-      "meetings": 4
+      "meetings": 5
     },
     "ncbda": {
       "meetings": 30

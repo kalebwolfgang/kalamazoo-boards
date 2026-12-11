@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-11",
   "meetings": [
     {
       "date": "2026-11-03",
@@ -99,7 +99,8 @@
       "abbr": "HDC",
       "name": "Historic District Commission",
       "youtube_url": "https://www.youtube.com/watch?v=kbnWlQekMck",
-      "agenda_url": "https://kalamazoomi.portal.civicclerk.com/event/2745/files/agenda/5589"
+      "agenda_url": "https://kalamazoomi.portal.civicclerk.com/event/2745/files/agenda/5589",
+      "minutes_url": "https://kalamazoomi.portal.civicclerk.com/event/2745/files/agenda/5692"
     },
     {
       "date": "2026-11-18",
@@ -255,19 +256,20 @@
     {
       "date": "2026-12-10",
       "display": "Thursday, December 10, 2026",
-      "time": "07:00 PM – 09:00 PM",
+      "time": "7:00 PM – 9:00 PM",
       "location": "City Commission Chambers, City Hall Second Floor, 241 W South St",
       "abbr": "ZBA",
-      "name": "Zoning Board of Appeals"
+      "name": "Zoning Board of Appeals",
+      "youtube_url": "https://www.youtube.com/watch?v=eWG0U-FGRB8",
+      "agenda_url": "https://kalamazoomi.portal.civicclerk.com/event/2624/files/agenda/5652"
     },
     {
       "date": "2026-12-10",
       "display": "Thursday, December 10, 2026",
-      "time": "05:30 PM – 07:30 PM",
+      "time": "5:30 PM – 7:30 PM",
       "location": "Community Room at City Hall, 241 W. South Street",
       "abbr": "CDAAC",
-      "name": "Community Development Act Advisory Committee",
-      "isSpecial": true
+      "name": "Community Development Act Advisory Committee"
     },
     {
       "date": "2026-12-15",

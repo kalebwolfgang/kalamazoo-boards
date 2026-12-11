@@ -1,15 +1,10 @@
 {
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-11",
   "metadata": {
     "time": "07:00 PM – 09:00 PM",
     "location": "City Commission Chambers, City Hall Second Floor, 241 W South St"
   },
   "upcoming_meetings": [
-    {
-      "date": "2026-12-10",
-      "display": "Thursday, December 10, 2026",
-      "time": "07:00 PM – 09:00 PM"
-    },
     {
       "date": "2027-01-14",
       "display": "Thursday, January 14, 2027",
@@ -29,7 +24,9 @@
       "location": null,
       "sourceUrl": "https://kalamazoomi.portal.civicclerk.com/event/2624/overview",
       "scrapedAt": "2026-12-10T04:58:26.850818+00:00",
-      "meeting_type": "Zoning Board of Appeals"
+      "meeting_type": "Zoning Board of Appeals",
+      "youtube_id": "eWG0U-FGRB8",
+      "youtube_url": "https://www.youtube.com/watch?v=eWG0U-FGRB8"
     },
     {
       "date": "2026-11-12",
@@ -829,6 +826,13 @@
     }
   ],
   "recordings": [
+    {
+      "date": "2026-12-10",
+      "display": "December 10, 2026",
+      "youtube_id": "eWG0U-FGRB8",
+      "youtube_url": "https://www.youtube.com/watch?v=eWG0U-FGRB8",
+      "title": "December 10, 2026 Zoning Board of Appeals"
+    },
     {
       "date": "2026-11-12",
       "display": "November 12, 2026",
