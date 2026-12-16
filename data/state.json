@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-15T16:05:19.144054-05:00",
-  "totalMeetings": 657,
+  "timestamp": "2026-12-16T01:56:20.401826-05:00",
+  "totalMeetings": 658,
   "byBoard": {
     "crb": {
       "meetings": 28
@@ -24,7 +24,7 @@
       "meetings": 16
     },
     "ecc": {
-      "meetings": 28
+      "meetings": 29
     },
     "hdc": {
       "meetings": 46
