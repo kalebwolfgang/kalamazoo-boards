@@ -1,16 +1,10 @@
 {
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-17",
   "metadata": {
-    "time": "04:30 PM – 06:30 PM",
+    "time": "4:30 PM – 6:30 PM",
     "location": "City Commission Chambers, City Hall Second Floor, 241 W South St"
   },
-  "upcoming_meetings": [
-    {
-      "date": "2026-12-16",
-      "display": "Wednesday, December 16, 2026",
-      "time": "04:30 PM – 06:30 PM"
-    }
-  ],
+  "upcoming_meetings": [],
   "meetings": [
     {
       "date": "2026-12-16",
@@ -24,7 +18,9 @@
       "location": null,
       "sourceUrl": "https://kalamazoomi.portal.civicclerk.com/event/2759/overview",
       "scrapedAt": "2026-12-16T06:56:03.482534+00:00",
-      "meeting_type": "Environmental Concerns Committee"
+      "meeting_type": "Environmental Concerns Committee",
+      "youtube_id": "7yodWaB1sSM",
+      "youtube_url": "https://www.youtube.com/watch?v=7yodWaB1sSM"
     },
     {
       "date": "2026-11-18",
@@ -407,6 +403,13 @@
     }
   ],
   "recordings": [
+    {
+      "date": "2026-12-16",
+      "display": "December 16, 2026",
+      "youtube_id": "7yodWaB1sSM",
+      "youtube_url": "https://www.youtube.com/watch?v=7yodWaB1sSM",
+      "title": "December 16, 2026 Environmental Concerns Committee"
+    },
     {
       "date": "2026-10-21",
       "display": "October 21, 2026",

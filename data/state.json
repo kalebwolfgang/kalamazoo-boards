@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-16T17:07:19.757399-05:00",
-  "totalMeetings": 658,
+  "timestamp": "2026-12-17T02:58:50.026835-05:00",
+  "totalMeetings": 662,
   "byBoard": {
     "crb": {
       "meetings": 28
     },
     "bra": {
-      "meetings": 50
+      "meetings": 51
     },
     "cpsrab": {
       "meetings": 53
@@ -18,7 +18,7 @@
       "meetings": 47
     },
     "edc": {
-      "meetings": 47
+      "meetings": 48
     },
     "ec": {
       "meetings": 16
@@ -54,7 +54,7 @@
       "meetings": 2
     },
     "bor": {
-      "meetings": 1
+      "meetings": 2
     },
     "ric": {
       "meetings": 3
@@ -72,7 +72,7 @@
       "meetings": 5
     },
     "ncbda": {
-      "meetings": 30
+      "meetings": 31
     },
     "spk": {
       "meetings": 12

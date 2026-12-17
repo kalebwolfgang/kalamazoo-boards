@@ -1,18 +1,22 @@
 {
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-17",
   "metadata": {
     "time": "TBD",
     "location": "City Hall, 241 W South St",
     "meetingScheduleNote": "Seasonal — March hearings, July and December corrections"
   },
-  "upcoming_meetings": [
+  "upcoming_meetings": [],
+  "meetings": [
     {
       "date": "2026-12-16",
       "display": "Wednesday, December 16, 2026",
-      "time": "9:00 AM"
-    }
-  ],
-  "meetings": [
+      "minutes_url": null,
+      "agenda_url": null,
+      "location": null,
+      "scrapedAt": "2026-12-17T07:58:34.338151+00:00",
+      "sourceUrl": "https://www.kalamazoocity.org/Government/Boards-Commissions/Board-of-Review-for-Assessments",
+      "link_label": "No documents posted"
+    },
     {
       "date": "2026-07-22",
       "display": "July 22, 2026"

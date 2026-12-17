@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-17",
   "metadata": {
     "time": "06:00 PM – 07:00 PM",
     "location": "Northside Association for Community Development, 612 N Park St"
@@ -12,6 +12,20 @@
     }
   ],
   "meetings": [
+    {
+      "date": "2026-12-17",
+      "display": "December 17, 2026",
+      "event_id": 2721,
+      "url": "https://kalamazoomi.portal.civicclerk.com/event/2721/files/agenda/5686",
+      "link_label": "Agenda",
+      "isCancelled": false,
+      "minutes_url": null,
+      "agenda_url": "https://kalamazoomi.portal.civicclerk.com/event/2721/files/agenda/5686",
+      "location": null,
+      "sourceUrl": "https://kalamazoomi.portal.civicclerk.com/event/2721/overview",
+      "scrapedAt": "2026-12-17T07:58:34.403517+00:00",
+      "meeting_type": "Northside Cultural Business District Authority Board"
+    },
     {
       "date": "2026-11-19",
       "display": "November 19, 2026",
