@@ -1,39 +1,21 @@
 {
-  "lastUpdated": "2026-12-16",
+  "lastUpdated": "2026-12-17",
   "meetings": [
     {
-      "date": "2026-12-16",
-      "display": "Wednesday, December 16, 2026",
-      "time": "04:30 PM – 06:30 PM",
-      "location": "City Commission Chambers, City Hall Second Floor, 241 W South St",
-      "abbr": "ECC",
-      "name": "Environmental Concerns Committee"
-    },
-    {
-      "date": "2026-12-16",
-      "display": "Wednesday, December 16, 2026",
-      "time": "9:00 AM",
-      "location": "City Hall, 241 W South St",
-      "abbr": "BOR",
-      "name": "Board of Review for Assessments"
-    },
-    {
       "date": "2026-12-17",
       "display": "Thursday, December 17, 2026",
       "time": "07:45 AM – 09:30 AM",
-      "location": "Crosstown Training Room, 150 E. Crosstown Pkwy, 1st floor",
+      "location": "Community Planning & Economic Development Offices, 150 E Crosstown Pkwy",
       "abbr": "BRA",
-      "name": "Brownfield Redevelopment Authority Board",
-      "locationChanged": true
+      "name": "Brownfield Redevelopment Authority Board"
     },
     {
       "date": "2026-12-17",
       "display": "Thursday, December 17, 2026",
       "time": "07:45 AM – 09:30 AM",
-      "location": "Crosstown Training Room, 150 E. Crosstown Pkwy, 1st floor",
+      "location": "Community Planning & Economic Development Offices, 150 E Crosstown Pkwy",
       "abbr": "EDC",
-      "name": "Economic Development Corporation Board",
-      "locationChanged": true
+      "name": "Economic Development Corporation Board"
     },
     {
       "date": "2026-12-17",
