@@ -1,17 +1,21 @@
 {
-  "last_updated": "2026-12-17",
+  "last_updated": "2026-12-18",
   "metadata": {
-    "time": "04:00 PM – 06:00 PM",
+    "time": "4:00 PM – 6:00 PM",
     "location": "City Hall, 241 W South St"
   },
-  "upcoming_meetings": [
+  "upcoming_meetings": [],
+  "meetings": [
     {
       "date": "2026-12-17",
       "display": "Thursday, December 17, 2026",
-      "time": "04:00 PM – 06:00 PM"
-    }
-  ],
-  "meetings": [
+      "minutes_url": null,
+      "agenda_url": null,
+      "location": null,
+      "scrapedAt": "2026-12-18T07:39:47.844265+00:00",
+      "sourceUrl": "https://www.kalamazoocity.org/Government/Boards-Commissions/Building-Board-of-Appeals",
+      "link_label": "No documents posted"
+    },
     {
       "date": "2026-11-19",
       "display": "Thursday, November 19, 2026",

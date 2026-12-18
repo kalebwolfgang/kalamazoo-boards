@@ -1,16 +1,10 @@
 {
-  "last_updated": "2026-12-17",
+  "last_updated": "2026-12-18",
   "metadata": {
-    "time": "06:00 PM – 07:00 PM",
+    "time": "6:00 PM – 7:00 PM",
     "location": "Northside Association for Community Development, 612 N Park St"
   },
-  "upcoming_meetings": [
-    {
-      "date": "2026-12-17",
-      "display": "Thursday, December 17, 2026",
-      "time": "06:00 PM – 07:00 PM"
-    }
-  ],
+  "upcoming_meetings": [],
   "meetings": [
     {
       "date": "2026-12-17",

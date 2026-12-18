@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-17T13:53:28.240052-05:00",
-  "totalMeetings": 662,
+  "timestamp": "2026-12-18T02:40:03.426094-05:00",
+  "totalMeetings": 665,
   "byBoard": {
     "crb": {
       "meetings": 28
@@ -36,7 +36,7 @@
       "meetings": 3
     },
     "nfp": {
-      "meetings": 31
+      "meetings": 32
     },
     "pc": {
       "meetings": 60
@@ -60,13 +60,13 @@
       "meetings": 3
     },
     "kmga": {
-      "meetings": 8
+      "meetings": 9
     },
     "tre": {
       "meetings": 10
     },
     "bba": {
-      "meetings": 8
+      "meetings": 9
     },
     "cdaac": {
       "meetings": 5

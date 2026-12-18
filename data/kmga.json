@@ -1,21 +1,21 @@
 {
-  "last_updated": "2026-12-17",
+  "last_updated": "2026-12-18",
   "metadata": {
-    "time": "04:00 PM – 05:00 PM",
+    "time": "12:00 PM – 2:00 PM",
     "location": "TBD"
   },
-  "upcoming_meetings": [
+  "upcoming_meetings": [],
+  "meetings": [
     {
       "date": "2026-12-17",
       "display": "Thursday, December 17, 2026",
-      "time": "12:00 PM",
+      "minutes_url": null,
+      "agenda_url": null,
       "location": "Eastern Hills Golf Course, 6075 E G Ave Kalamazoo 49004",
-      "isSpecial": true,
-      "previousTime": "4:00 PM",
-      "timeChanged": true
-    }
-  ],
-  "meetings": [
+      "scrapedAt": "2026-12-18T07:39:47.811760+00:00",
+      "sourceUrl": "https://www.kalamazoocity.org/Government/Boards-Commissions/Kalamazoo-Municipal-Golf-Association",
+      "link_label": "No documents posted"
+    },
     {
       "date": "2026-11-19",
       "display": "Thursday, November 19, 2026",

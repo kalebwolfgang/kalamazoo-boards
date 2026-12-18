@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-17T18:53:47.499469+00:00",
-  "runId": "95cd42f1",
+  "timestamp": "2026-12-18T07:40:03.771685+00:00",
+  "runId": "1390e815",
   "validationPassed": true,
   "changes": [
     {
@@ -11,7 +11,7 @@
     {
       "board": "bra",
       "meetings": 51,
-      "upcoming": 1
+      "upcoming": 0
     },
     {
       "board": "cpsrab",
@@ -31,7 +31,7 @@
     {
       "board": "edc",
       "meetings": 48,
-      "upcoming": 1
+      "upcoming": 0
     },
     {
       "board": "ec",
@@ -60,7 +60,7 @@
     },
     {
       "board": "nfp",
-      "meetings": 31,
+      "meetings": 32,
       "upcoming": 1
     },
     {
@@ -100,8 +100,8 @@
     },
     {
       "board": "kmga",
-      "meetings": 8,
-      "upcoming": 1
+      "meetings": 9,
+      "upcoming": 0
     },
     {
       "board": "tre",
@@ -110,8 +110,8 @@
     },
     {
       "board": "bba",
-      "meetings": 8,
-      "upcoming": 1
+      "meetings": 9,
+      "upcoming": 0
     },
     {
       "board": "cdaac",
@@ -121,7 +121,7 @@
     {
       "board": "ncbda",
       "meetings": 31,
-      "upcoming": 1
+      "upcoming": 0
     },
     {
       "board": "spk",
