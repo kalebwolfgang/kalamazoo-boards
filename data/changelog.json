@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-18T18:43:06.714900+00:00",
-  "runId": "1684475a",
+  "timestamp": "2026-12-19T07:20:05.408018+00:00",
+  "runId": "886568cb",
   "validationPassed": true,
   "changes": [
     {
@@ -61,7 +61,7 @@
     {
       "board": "nfp",
       "meetings": 32,
-      "upcoming": 1
+      "upcoming": 0
     },
     {
       "board": "pc",

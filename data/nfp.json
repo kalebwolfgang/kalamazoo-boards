@@ -1,16 +1,10 @@
 {
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-19",
   "metadata": {
-    "time": "04:00 PM – 06:00 PM",
+    "time": "4:00 PM – 6:00 PM",
     "location": "City Commission Chambers, City Hall Second Floor, 241 W South St"
   },
-  "upcoming_meetings": [
-    {
-      "date": "2026-12-18",
-      "display": "Friday, December 18, 2026",
-      "time": "04:00 PM – 06:00 PM"
-    }
-  ],
+  "upcoming_meetings": [],
   "meetings": [
     {
       "date": "2026-12-18",
@@ -24,7 +18,9 @@
       "location": null,
       "sourceUrl": "https://kalamazoomi.portal.civicclerk.com/event/2733/overview",
       "scrapedAt": "2026-12-18T07:39:47.388681+00:00",
-      "meeting_type": "Natural Features Protection Review Board"
+      "meeting_type": "Natural Features Protection Review Board",
+      "youtube_id": "UuAvv2qROlc",
+      "youtube_url": "https://www.youtube.com/watch?v=UuAvv2qROlc"
     },
     {
       "date": "2026-11-24",
@@ -440,6 +436,13 @@
     }
   ],
   "recordings": [
+    {
+      "date": "2026-12-18",
+      "display": "December 18, 2026",
+      "youtube_id": "UuAvv2qROlc",
+      "youtube_url": "https://www.youtube.com/watch?v=UuAvv2qROlc",
+      "title": "December 18, 2026 Natural Features Protection and Review Board"
+    },
     {
       "date": "2026-11-24",
       "display": "November 24, 2026",

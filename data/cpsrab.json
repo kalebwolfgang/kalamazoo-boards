@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-19",
   "metadata": {
     "time": "06:00 PM – 08:00 PM",
     "location": "City Commission Chambers, City Hall Second Floor, 241 W South St"
@@ -53,13 +53,13 @@
     },
     {
       "date": "2026-11-10",
-      "display": "Tuesday, November 10, 2026",
-      "minutes_url": null,
+      "display": "November 10, 2026",
       "agenda_url": null,
-      "location": null,
+      "minutes_url": "https://www.kalamazoocity.org/files/assets/public/v/1/minutes-amp-agendas/cpsrab/november-10-2026_final.pdf",
+      "link_label": "Minutes",
+      "isCancelled": false,
+      "sourceUrl": "https://www.kalamazoocity.org/Government/Boards-Commissions/Minutes-Agendas",
       "scrapedAt": "2026-11-11T08:45:00.703172+00:00",
-      "sourceUrl": "https://www.kalamazoocity.org/Government/Boards-Commissions/Citizens-Public-Safety-Review-and-Appeal-Board-CPSRAB",
-      "link_label": "No documents posted",
       "youtube_id": "zo4bNHB0V4M",
       "youtube_url": "https://www.youtube.com/watch?v=zo4bNHB0V4M"
     },

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-19",
   "meetings": [
     {
       "date": "2026-11-03",
@@ -44,7 +44,8 @@
       "location": "City Commission Chambers, City Hall Second Floor, 241 W South St",
       "abbr": "CPSRAB",
       "name": "Citizens Public Safety Review and Appeal Board",
-      "youtube_url": "https://www.youtube.com/watch?v=zo4bNHB0V4M"
+      "youtube_url": "https://www.youtube.com/watch?v=zo4bNHB0V4M",
+      "minutes_url": "https://www.kalamazoocity.org/files/assets/public/v/1/minutes-amp-agendas/cpsrab/november-10-2026_final.pdf"
     },
     {
       "date": "2026-11-10",
@@ -345,10 +346,12 @@
     {
       "date": "2026-12-18",
       "display": "Friday, December 18, 2026",
-      "time": "04:00 PM – 06:00 PM",
+      "time": "4:00 PM – 6:00 PM",
       "location": "City Commission Chambers, City Hall Second Floor, 241 W South St",
       "abbr": "NFP",
-      "name": "Natural Features Protection Review Board"
+      "name": "Natural Features Protection Review Board",
+      "youtube_url": "https://www.youtube.com/watch?v=UuAvv2qROlc",
+      "agenda_url": "https://kalamazoomi.portal.civicclerk.com/event/2733/files/agenda/5705"
     },
     {
       "date": "2026-12-21",
