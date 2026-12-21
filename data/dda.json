@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-21",
   "metadata": {
     "time": "03:00 PM – 05:00 PM",
     "location": "City Hall, 241 W South St"
@@ -12,6 +12,20 @@
     }
   ],
   "meetings": [
+    {
+      "date": "2026-12-21",
+      "display": "December 21, 2026",
+      "event_id": 2671,
+      "url": "https://kalamazoomi.portal.civicclerk.com/event/2671/files/agenda/5720",
+      "link_label": "Agenda",
+      "isCancelled": false,
+      "minutes_url": null,
+      "agenda_url": "https://kalamazoomi.portal.civicclerk.com/event/2671/files/agenda/5720",
+      "location": null,
+      "sourceUrl": "https://kalamazoomi.portal.civicclerk.com/event/2671/overview",
+      "scrapedAt": "2026-12-21T08:18:29.083841+00:00",
+      "meeting_type": "Downtown Development Authority Board"
+    },
     {
       "date": "2026-11-16",
       "display": "November 16, 2026",
