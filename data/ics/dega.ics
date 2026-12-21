@@ -27,4 +27,39 @@ DTEND;TZID=America/Detroit:20261221T170000
 SUMMARY:Downtown Economic Growth Authority Board — City of Kalamazoo
 LOCATION:City Hall, 241 W South St
 END:VEVENT
+BEGIN:VEVENT
+UID:DEGA-2027-01-18@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270118T150000
+DTEND;TZID=America/Detroit:20270118T170000
+SUMMARY:Downtown Economic Growth Authority Board — City of Kalamazoo
+LOCATION:City Hall, 241 W South St
+END:VEVENT
+BEGIN:VEVENT
+UID:DEGA-2027-02-15@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270215T150000
+DTEND;TZID=America/Detroit:20270215T170000
+SUMMARY:Downtown Economic Growth Authority Board — City of Kalamazoo
+LOCATION:City Hall, 241 W South St
+END:VEVENT
+BEGIN:VEVENT
+UID:DEGA-2027-03-15@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270315T150000
+DTEND;TZID=America/Detroit:20270315T170000
+SUMMARY:Downtown Economic Growth Authority Board — City of Kalamazoo
+LOCATION:City Hall, 241 W South St
+END:VEVENT
+BEGIN:VEVENT
+UID:DEGA-2027-04-19@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270419T150000
+DTEND;TZID=America/Detroit:20270419T170000
+SUMMARY:Downtown Economic Growth Authority Board — City of Kalamazoo
+LOCATION:City Hall, 241 W South St
+END:VEVENT
+BEGIN:VEVENT
+UID:DEGA-2027-05-10@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270510T150000
+DTEND;TZID=America/Detroit:20270510T170000
+SUMMARY:Downtown Economic Growth Authority Board — City of Kalamazoo
+LOCATION:City Hall, 241 W South St
+END:VEVENT
 END:VCALENDAR

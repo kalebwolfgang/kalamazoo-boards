@@ -4,7 +4,41 @@
     "time": "4:00 PM – 6:00 PM",
     "location": "City Commission Chambers, City Hall Second Floor, 241 W South St"
   },
-  "upcoming_meetings": [],
+  "upcoming_meetings": [
+    {
+      "date": "2027-01-26",
+      "display": "Tuesday, January 26, 2027",
+      "time": "4:00 PM – 6:00 PM",
+      "location": "Crosstown Community Rooms, 2nd floor, 150 E Crosstown Parkway",
+      "notOnCityCalendar": true
+    },
+    {
+      "date": "2027-02-23",
+      "display": "Tuesday, February 23, 2027",
+      "time": "4:00 PM – 6:00 PM",
+      "location": "Crosstown Community Rooms, 2nd floor, 150 E Crosstown Parkway",
+      "notOnCityCalendar": true
+    },
+    {
+      "date": "2027-03-23",
+      "display": "Tuesday, March 23, 2027",
+      "time": "4:00 PM – 6:00 PM",
+      "location": "Crosstown Community Rooms, 2nd floor, 150 E Crosstown Parkway",
+      "notOnCityCalendar": true
+    },
+    {
+      "date": "2027-04-27",
+      "display": "Tuesday, April 27, 2027",
+      "time": "4:00 PM – 6:00 PM",
+      "location": "Crosstown Community Rooms, 2nd floor, 150 E Crosstown Parkway"
+    },
+    {
+      "date": "2027-05-25",
+      "display": "Tuesday, May 25, 2027",
+      "time": "4:00 PM – 6:00 PM",
+      "location": "Crosstown Community Rooms, 2nd floor, 150 E Crosstown Parkway"
+    }
+  ],
   "meetings": [
     {
       "date": "2026-12-18",

@@ -9,6 +9,34 @@
       "date": "2026-12-21",
       "display": "Monday, December 21, 2026",
       "time": "03:00 PM – 05:00 PM"
+    },
+    {
+      "date": "2027-01-18",
+      "display": "Monday, January 18, 2027",
+      "time": "03:00 PM – 05:00 PM",
+      "notOnCityCalendar": true
+    },
+    {
+      "date": "2027-02-15",
+      "display": "Monday, February 15, 2027",
+      "time": "03:00 PM – 05:00 PM",
+      "notOnCityCalendar": true
+    },
+    {
+      "date": "2027-03-15",
+      "display": "Monday, March 15, 2027",
+      "time": "03:00 PM – 05:00 PM",
+      "notOnCityCalendar": true
+    },
+    {
+      "date": "2027-04-19",
+      "display": "Monday, April 19, 2027",
+      "time": "03:00 PM – 05:00 PM"
+    },
+    {
+      "date": "2027-05-10",
+      "display": "Monday, May 10, 2027",
+      "time": "03:00 PM – 05:00 PM"
     }
   ],
   "meetings": [

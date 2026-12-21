@@ -4,7 +4,41 @@
     "time": "5:00 PM – 7:00 PM",
     "location": "City Commission Chambers, City Hall Second Floor, 241 W South St"
   },
-  "upcoming_meetings": [],
+  "upcoming_meetings": [
+    {
+      "date": "2027-01-19",
+      "display": "Tuesday, January 19, 2027",
+      "time": "5:00 PM – 7:00 PM",
+      "notOnCityCalendar": true
+    },
+    {
+      "date": "2027-02-16",
+      "display": "Tuesday, February 16, 2027",
+      "time": "5:00 PM – 7:00 PM",
+      "notOnCityCalendar": true
+    },
+    {
+      "date": "2027-03-16",
+      "display": "Tuesday, March 16, 2027",
+      "time": "5:00 PM – 7:00 PM",
+      "notOnCityCalendar": true
+    },
+    {
+      "date": "2027-04-20",
+      "display": "Tuesday, April 20, 2027",
+      "time": "5:00 PM – 7:00 PM"
+    },
+    {
+      "date": "2027-05-18",
+      "display": "Tuesday, May 18, 2027",
+      "time": "5:00 PM – 7:00 PM"
+    },
+    {
+      "date": "2027-06-15",
+      "display": "Tuesday, June 15, 2027",
+      "time": "5:00 PM – 7:00 PM"
+    }
+  ],
   "meetings": [
     {
       "date": "2026-12-15",

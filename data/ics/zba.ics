@@ -27,4 +27,39 @@ DTEND;TZID=America/Detroit:20270114T210000
 SUMMARY:Zoning Board of Appeals — City of Kalamazoo
 LOCATION:City Commission Chambers, City Hall Second Floor, 241 W South St
 END:VEVENT
+BEGIN:VEVENT
+UID:ZBA-2027-02-11@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270211T190000
+DTEND;TZID=America/Detroit:20270211T210000
+SUMMARY:Zoning Board of Appeals — City of Kalamazoo
+LOCATION:City Commission Chambers, City Hall Second Floor, 241 W South St
+END:VEVENT
+BEGIN:VEVENT
+UID:ZBA-2027-03-11@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270311T190000
+DTEND;TZID=America/Detroit:20270311T210000
+SUMMARY:Zoning Board of Appeals — City of Kalamazoo
+LOCATION:City Commission Chambers, City Hall Second Floor, 241 W South St
+END:VEVENT
+BEGIN:VEVENT
+UID:ZBA-2027-04-08@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270408T190000
+DTEND;TZID=America/Detroit:20270408T210000
+SUMMARY:Zoning Board of Appeals — City of Kalamazoo
+LOCATION:City Commission Chambers, City Hall Second Floor, 241 W South St
+END:VEVENT
+BEGIN:VEVENT
+UID:ZBA-2027-05-13@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270513T190000
+DTEND;TZID=America/Detroit:20270513T210000
+SUMMARY:Zoning Board of Appeals — City of Kalamazoo
+LOCATION:City Commission Chambers, City Hall Second Floor, 241 W South St
+END:VEVENT
+BEGIN:VEVENT
+UID:ZBA-2027-06-10@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270610T190000
+DTEND;TZID=America/Detroit:20270610T210000
+SUMMARY:Zoning Board of Appeals — City of Kalamazoo
+LOCATION:City Commission Chambers, City Hall Second Floor, 241 W South St
+END:VEVENT
 END:VCALENDAR

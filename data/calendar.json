@@ -375,7 +375,8 @@
       "time": "07:00 PM – 09:00 PM",
       "location": "City Commission Chambers, City Hall Second Floor, 241 W South St",
       "abbr": "PC",
-      "name": "Planning Commission"
+      "name": "Planning Commission",
+      "isCancelled": true
     },
     {
       "date": "2027-01-12",
@@ -394,12 +395,129 @@
       "name": "Zoning Board of Appeals"
     },
     {
+      "date": "2027-01-18",
+      "display": "Monday, January 18, 2027",
+      "time": "03:00 PM – 05:00 PM",
+      "location": "City Hall, 241 W South St",
+      "abbr": "DDA",
+      "name": "Downtown Development Authority Board",
+      "notOnCityCalendar": true
+    },
+    {
+      "date": "2027-01-18",
+      "display": "Monday, January 18, 2027",
+      "time": "03:00 PM – 05:00 PM",
+      "location": "City Hall, 241 W South St",
+      "abbr": "DEGA",
+      "name": "Downtown Economic Growth Authority Board",
+      "notOnCityCalendar": true
+    },
+    {
+      "date": "2027-01-19",
+      "display": "Tuesday, January 19, 2027",
+      "time": "5:00 PM – 7:00 PM",
+      "location": "City Commission Chambers, City Hall Second Floor, 241 W South St",
+      "abbr": "HDC",
+      "name": "Historic District Commission",
+      "notOnCityCalendar": true
+    },
+    {
+      "date": "2027-01-26",
+      "display": "Tuesday, January 26, 2027",
+      "time": "4:00 PM – 6:00 PM",
+      "location": "Crosstown Community Rooms, 2nd floor, 150 E Crosstown Parkway",
+      "abbr": "NFP",
+      "name": "Natural Features Protection Review Board",
+      "notOnCityCalendar": true
+    },
+    {
+      "date": "2027-02-03",
+      "display": "Wednesday, February 3, 2027",
+      "time": "5:00 PM",
+      "location": "Crosstown Community Room, Second Floor, 150 E Crosstown Pkwy",
+      "abbr": "CRB",
+      "name": "Civil Rights Board",
+      "notOnCityCalendar": true
+    },
+    {
+      "date": "2027-02-04",
+      "display": "Thursday, February 4, 2027",
+      "time": "7:00 PM – 9:00 PM",
+      "location": "City Commission Chambers, City Hall Second Floor, 241 W South St",
+      "abbr": "PC",
+      "name": "Planning Commission",
+      "notOnCityCalendar": true
+    },
+    {
       "date": "2027-02-09",
       "display": "Tuesday, February 9, 2027",
       "time": "06:00 PM – 08:00 PM",
       "location": "City Commission Chambers, City Hall Second Floor, 241 W South St",
       "abbr": "CPSRAB",
       "name": "Citizens Public Safety Review and Appeal Board",
+      "notOnCityCalendar": true
+    },
+    {
+      "date": "2027-02-11",
+      "display": "Thursday, February 11, 2027",
+      "time": "07:00 PM – 09:00 PM",
+      "location": "City Commission Chambers, City Hall Second Floor, 241 W South St",
+      "abbr": "ZBA",
+      "name": "Zoning Board of Appeals",
+      "notOnCityCalendar": true
+    },
+    {
+      "date": "2027-02-15",
+      "display": "Monday, February 15, 2027",
+      "time": "03:00 PM – 05:00 PM",
+      "location": "City Hall, 241 W South St",
+      "abbr": "DDA",
+      "name": "Downtown Development Authority Board",
+      "notOnCityCalendar": true
+    },
+    {
+      "date": "2027-02-15",
+      "display": "Monday, February 15, 2027",
+      "time": "03:00 PM – 05:00 PM",
+      "location": "City Hall, 241 W South St",
+      "abbr": "DEGA",
+      "name": "Downtown Economic Growth Authority Board",
+      "notOnCityCalendar": true
+    },
+    {
+      "date": "2027-02-16",
+      "display": "Tuesday, February 16, 2027",
+      "time": "5:00 PM – 7:00 PM",
+      "location": "City Commission Chambers, City Hall Second Floor, 241 W South St",
+      "abbr": "HDC",
+      "name": "Historic District Commission",
+      "notOnCityCalendar": true
+    },
+    {
+      "date": "2027-02-18",
+      "display": "Thursday, February 18, 2027",
+      "time": "6:00 PM – 7:00 PM",
+      "location": "Northside Association for Community Development, 612 N Park St",
+      "abbr": "NCBDA",
+      "name": "Northside Cultural Business District Authority Board",
+      "notOnCityCalendar": true
+    },
+    {
+      "date": "2027-02-23",
+      "display": "Tuesday, February 23, 2027",
+      "time": "4:00 PM – 6:00 PM",
+      "location": "Crosstown Community Rooms, 2nd floor, 150 E Crosstown Parkway",
+      "abbr": "NFP",
+      "name": "Natural Features Protection Review Board",
+      "notOnCityCalendar": true
+    },
+    {
+      "date": "2027-03-04",
+      "display": "Thursday, March 4, 2027",
+      "time": "7:00 PM – 9:00 PM",
+      "location": "City Commission Chambers, City Hall Second Floor, 241 W South St",
+      "abbr": "PC",
+      "name": "Planning Commission",
       "notOnCityCalendar": true
     },
     {
@@ -412,12 +530,147 @@
       "notOnCityCalendar": true
     },
     {
+      "date": "2027-03-11",
+      "display": "Thursday, March 11, 2027",
+      "time": "07:00 PM – 09:00 PM",
+      "location": "City Commission Chambers, City Hall Second Floor, 241 W South St",
+      "abbr": "ZBA",
+      "name": "Zoning Board of Appeals",
+      "notOnCityCalendar": true
+    },
+    {
+      "date": "2027-03-15",
+      "display": "Monday, March 15, 2027",
+      "time": "03:00 PM – 05:00 PM",
+      "location": "City Hall, 241 W South St",
+      "abbr": "DDA",
+      "name": "Downtown Development Authority Board",
+      "notOnCityCalendar": true
+    },
+    {
+      "date": "2027-03-15",
+      "display": "Monday, March 15, 2027",
+      "time": "03:00 PM – 05:00 PM",
+      "location": "City Hall, 241 W South St",
+      "abbr": "DEGA",
+      "name": "Downtown Economic Growth Authority Board",
+      "notOnCityCalendar": true
+    },
+    {
+      "date": "2027-03-16",
+      "display": "Tuesday, March 16, 2027",
+      "time": "5:00 PM – 7:00 PM",
+      "location": "City Commission Chambers, City Hall Second Floor, 241 W South St",
+      "abbr": "HDC",
+      "name": "Historic District Commission",
+      "notOnCityCalendar": true
+    },
+    {
+      "date": "2027-03-23",
+      "display": "Tuesday, March 23, 2027",
+      "time": "4:00 PM – 6:00 PM",
+      "location": "Crosstown Community Rooms, 2nd floor, 150 E Crosstown Parkway",
+      "abbr": "NFP",
+      "name": "Natural Features Protection Review Board",
+      "notOnCityCalendar": true
+    },
+    {
+      "date": "2027-04-07",
+      "display": "Wednesday, April 7, 2027",
+      "time": "5:00 PM",
+      "location": "Crosstown Community Room, Second Floor, 150 E Crosstown Pkwy",
+      "abbr": "CRB",
+      "name": "Civil Rights Board",
+      "notOnCityCalendar": true
+    },
+    {
+      "date": "2027-04-07",
+      "display": "Wednesday, April 7, 2027",
+      "time": "7:00 PM – 9:00 PM",
+      "location": "City Commission Chambers, City Hall Second Floor, 241 W South St",
+      "abbr": "PC",
+      "name": "Planning Commission"
+    },
+    {
+      "date": "2027-04-08",
+      "display": "Thursday, April 8, 2027",
+      "time": "07:00 PM – 09:00 PM",
+      "location": "City Commission Chambers, City Hall Second Floor, 241 W South St",
+      "abbr": "ZBA",
+      "name": "Zoning Board of Appeals"
+    },
+    {
       "date": "2027-04-13",
       "display": "Tuesday, April 13, 2027",
       "time": "06:00 PM – 08:00 PM",
       "location": "City Commission Chambers, City Hall Second Floor, 241 W South St",
       "abbr": "CPSRAB",
       "name": "Citizens Public Safety Review and Appeal Board"
+    },
+    {
+      "date": "2027-04-15",
+      "display": "Thursday, April 15, 2027",
+      "time": "6:00 PM – 7:00 PM",
+      "location": "Northside Association for Community Development, 612 N Park St",
+      "abbr": "NCBDA",
+      "name": "Northside Cultural Business District Authority Board",
+      "notOnCityCalendar": true
+    },
+    {
+      "date": "2027-04-19",
+      "display": "Monday, April 19, 2027",
+      "time": "03:00 PM – 05:00 PM",
+      "location": "City Hall, 241 W South St",
+      "abbr": "DDA",
+      "name": "Downtown Development Authority Board"
+    },
+    {
+      "date": "2027-04-19",
+      "display": "Monday, April 19, 2027",
+      "time": "03:00 PM – 05:00 PM",
+      "location": "City Hall, 241 W South St",
+      "abbr": "DEGA",
+      "name": "Downtown Economic Growth Authority Board"
+    },
+    {
+      "date": "2027-04-20",
+      "display": "Tuesday, April 20, 2027",
+      "time": "5:00 PM – 7:00 PM",
+      "location": "City Commission Chambers, City Hall Second Floor, 241 W South St",
+      "abbr": "HDC",
+      "name": "Historic District Commission"
+    },
+    {
+      "date": "2027-04-27",
+      "display": "Tuesday, April 27, 2027",
+      "time": "4:00 PM – 6:00 PM",
+      "location": "Crosstown Community Rooms, 2nd floor, 150 E Crosstown Parkway",
+      "abbr": "NFP",
+      "name": "Natural Features Protection Review Board"
+    },
+    {
+      "date": "2027-05-06",
+      "display": "Thursday, May 6, 2027",
+      "time": "7:00 PM – 9:00 PM",
+      "location": "City Commission Chambers, City Hall Second Floor, 241 W South St",
+      "abbr": "PC",
+      "name": "Planning Commission"
+    },
+    {
+      "date": "2027-05-10",
+      "display": "Monday, May 10, 2027",
+      "time": "03:00 PM – 05:00 PM",
+      "location": "City Hall, 241 W South St",
+      "abbr": "DDA",
+      "name": "Downtown Development Authority Board"
+    },
+    {
+      "date": "2027-05-10",
+      "display": "Monday, May 10, 2027",
+      "time": "03:00 PM – 05:00 PM",
+      "location": "City Hall, 241 W South St",
+      "abbr": "DEGA",
+      "name": "Downtown Economic Growth Authority Board"
     },
     {
       "date": "2027-05-11",
@@ -428,12 +681,76 @@
       "name": "Citizens Public Safety Review and Appeal Board"
     },
     {
+      "date": "2027-05-13",
+      "display": "Thursday, May 13, 2027",
+      "time": "07:00 PM – 09:00 PM",
+      "location": "City Commission Chambers, City Hall Second Floor, 241 W South St",
+      "abbr": "ZBA",
+      "name": "Zoning Board of Appeals"
+    },
+    {
+      "date": "2027-05-18",
+      "display": "Tuesday, May 18, 2027",
+      "time": "5:00 PM – 7:00 PM",
+      "location": "City Commission Chambers, City Hall Second Floor, 241 W South St",
+      "abbr": "HDC",
+      "name": "Historic District Commission"
+    },
+    {
+      "date": "2027-05-25",
+      "display": "Tuesday, May 25, 2027",
+      "time": "4:00 PM – 6:00 PM",
+      "location": "Crosstown Community Rooms, 2nd floor, 150 E Crosstown Parkway",
+      "abbr": "NFP",
+      "name": "Natural Features Protection Review Board"
+    },
+    {
+      "date": "2027-06-02",
+      "display": "Wednesday, June 2, 2027",
+      "time": "5:00 PM",
+      "location": "Crosstown Community Room, Second Floor, 150 E Crosstown Pkwy",
+      "abbr": "CRB",
+      "name": "Civil Rights Board"
+    },
+    {
+      "date": "2027-06-03",
+      "display": "Thursday, June 3, 2027",
+      "time": "7:00 PM – 9:00 PM",
+      "location": "City Commission Chambers, City Hall Second Floor, 241 W South St",
+      "abbr": "PC",
+      "name": "Planning Commission"
+    },
+    {
       "date": "2027-06-08",
       "display": "Tuesday, June 8, 2027",
       "time": "06:00 PM – 08:00 PM",
       "location": "City Commission Chambers, City Hall Second Floor, 241 W South St",
       "abbr": "CPSRAB",
       "name": "Citizens Public Safety Review and Appeal Board"
+    },
+    {
+      "date": "2027-06-10",
+      "display": "Thursday, June 10, 2027",
+      "time": "07:00 PM – 09:00 PM",
+      "location": "City Commission Chambers, City Hall Second Floor, 241 W South St",
+      "abbr": "ZBA",
+      "name": "Zoning Board of Appeals"
+    },
+    {
+      "date": "2027-06-15",
+      "display": "Tuesday, June 15, 2027",
+      "time": "5:00 PM – 7:00 PM",
+      "location": "City Commission Chambers, City Hall Second Floor, 241 W South St",
+      "abbr": "HDC",
+      "name": "Historic District Commission"
+    },
+    {
+      "date": "2027-06-17",
+      "display": "Thursday, June 17, 2027",
+      "time": "6:00 PM – 7:00 PM",
+      "location": "Northside Association for Community Development, 612 N Park St",
+      "abbr": "NCBDA",
+      "name": "Northside Cultural Business District Authority Board"
     }
   ]
 }

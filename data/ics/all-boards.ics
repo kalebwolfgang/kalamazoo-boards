@@ -36,6 +36,7 @@ LOCATION:City Hall, 241 W South St
 END:VEVENT
 BEGIN:VEVENT
 UID:PC-2027-01-07@kalamazoocity-boards
+STATUS:CANCELLED
 DTSTART;TZID=America/Detroit:20270107T190000
 DTEND;TZID=America/Detroit:20270107T210000
 SUMMARY:Planning Commission — City of Kalamazoo
@@ -56,10 +57,101 @@ SUMMARY:Zoning Board of Appeals — City of Kalamazoo
 LOCATION:City Commission Chambers, City Hall Second Floor, 241 W South St
 END:VEVENT
 BEGIN:VEVENT
+UID:DDA-2027-01-18@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270118T150000
+DTEND;TZID=America/Detroit:20270118T170000
+SUMMARY:Downtown Development Authority Board — City of Kalamazoo
+LOCATION:City Hall, 241 W South St
+END:VEVENT
+BEGIN:VEVENT
+UID:DEGA-2027-01-18@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270118T150000
+DTEND;TZID=America/Detroit:20270118T170000
+SUMMARY:Downtown Economic Growth Authority Board — City of Kalamazoo
+LOCATION:City Hall, 241 W South St
+END:VEVENT
+BEGIN:VEVENT
+UID:HDC-2027-01-19@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270119T170000
+DTEND;TZID=America/Detroit:20270119T190000
+SUMMARY:Historic District Commission — City of Kalamazoo
+LOCATION:City Commission Chambers, City Hall Second Floor, 241 W South St
+END:VEVENT
+BEGIN:VEVENT
+UID:NFP-2027-01-26@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270126T160000
+DTEND;TZID=America/Detroit:20270126T180000
+SUMMARY:Natural Features Protection Review Board — City of Kalamazoo
+LOCATION:Crosstown Community Rooms, 2nd floor, 150 E Crosstown Parkway
+END:VEVENT
+BEGIN:VEVENT
+UID:CRB-2027-02-03@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270203T170000
+DTEND;TZID=America/Detroit:20270203T190000
+SUMMARY:Civil Rights Board — City of Kalamazoo
+LOCATION:Crosstown Community Room, Second Floor, 150 E Crosstown Pkwy
+END:VEVENT
+BEGIN:VEVENT
+UID:PC-2027-02-04@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270204T190000
+DTEND;TZID=America/Detroit:20270204T210000
+SUMMARY:Planning Commission — City of Kalamazoo
+LOCATION:City Commission Chambers, City Hall Second Floor, 241 W South St
+END:VEVENT
+BEGIN:VEVENT
 UID:CPSRAB-2027-02-09@kalamazoocity-boards
 DTSTART;TZID=America/Detroit:20270209T180000
 DTEND;TZID=America/Detroit:20270209T200000
 SUMMARY:Citizens Public Safety Review and Appeal Board — City of Kalamazoo
+LOCATION:City Commission Chambers, City Hall Second Floor, 241 W South St
+END:VEVENT
+BEGIN:VEVENT
+UID:ZBA-2027-02-11@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270211T190000
+DTEND;TZID=America/Detroit:20270211T210000
+SUMMARY:Zoning Board of Appeals — City of Kalamazoo
+LOCATION:City Commission Chambers, City Hall Second Floor, 241 W South St
+END:VEVENT
+BEGIN:VEVENT
+UID:DDA-2027-02-15@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270215T150000
+DTEND;TZID=America/Detroit:20270215T170000
+SUMMARY:Downtown Development Authority Board — City of Kalamazoo
+LOCATION:City Hall, 241 W South St
+END:VEVENT
+BEGIN:VEVENT
+UID:DEGA-2027-02-15@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270215T150000
+DTEND;TZID=America/Detroit:20270215T170000
+SUMMARY:Downtown Economic Growth Authority Board — City of Kalamazoo
+LOCATION:City Hall, 241 W South St
+END:VEVENT
+BEGIN:VEVENT
+UID:HDC-2027-02-16@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270216T170000
+DTEND;TZID=America/Detroit:20270216T190000
+SUMMARY:Historic District Commission — City of Kalamazoo
+LOCATION:City Commission Chambers, City Hall Second Floor, 241 W South St
+END:VEVENT
+BEGIN:VEVENT
+UID:NCBDA-2027-02-18@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270218T180000
+DTEND;TZID=America/Detroit:20270218T190000
+SUMMARY:Northside Cultural Business District Authority Board — City of Kalamazoo
+LOCATION:Northside Association for Community Development, 612 N Park St
+END:VEVENT
+BEGIN:VEVENT
+UID:NFP-2027-02-23@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270223T160000
+DTEND;TZID=America/Detroit:20270223T180000
+SUMMARY:Natural Features Protection Review Board — City of Kalamazoo
+LOCATION:Crosstown Community Rooms, 2nd floor, 150 E Crosstown Parkway
+END:VEVENT
+BEGIN:VEVENT
+UID:PC-2027-03-04@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270304T190000
+DTEND;TZID=America/Detroit:20270304T210000
+SUMMARY:Planning Commission — City of Kalamazoo
 LOCATION:City Commission Chambers, City Hall Second Floor, 241 W South St
 END:VEVENT
 BEGIN:VEVENT
@@ -70,11 +162,123 @@ SUMMARY:Citizens Public Safety Review and Appeal Board — City of Kalamazoo
 LOCATION:City Commission Chambers, City Hall Second Floor, 241 W South St
 END:VEVENT
 BEGIN:VEVENT
+UID:ZBA-2027-03-11@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270311T190000
+DTEND;TZID=America/Detroit:20270311T210000
+SUMMARY:Zoning Board of Appeals — City of Kalamazoo
+LOCATION:City Commission Chambers, City Hall Second Floor, 241 W South St
+END:VEVENT
+BEGIN:VEVENT
+UID:DDA-2027-03-15@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270315T150000
+DTEND;TZID=America/Detroit:20270315T170000
+SUMMARY:Downtown Development Authority Board — City of Kalamazoo
+LOCATION:City Hall, 241 W South St
+END:VEVENT
+BEGIN:VEVENT
+UID:DEGA-2027-03-15@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270315T150000
+DTEND;TZID=America/Detroit:20270315T170000
+SUMMARY:Downtown Economic Growth Authority Board — City of Kalamazoo
+LOCATION:City Hall, 241 W South St
+END:VEVENT
+BEGIN:VEVENT
+UID:HDC-2027-03-16@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270316T170000
+DTEND;TZID=America/Detroit:20270316T190000
+SUMMARY:Historic District Commission — City of Kalamazoo
+LOCATION:City Commission Chambers, City Hall Second Floor, 241 W South St
+END:VEVENT
+BEGIN:VEVENT
+UID:NFP-2027-03-23@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270323T160000
+DTEND;TZID=America/Detroit:20270323T180000
+SUMMARY:Natural Features Protection Review Board — City of Kalamazoo
+LOCATION:Crosstown Community Rooms, 2nd floor, 150 E Crosstown Parkway
+END:VEVENT
+BEGIN:VEVENT
+UID:CRB-2027-04-07@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270407T170000
+DTEND;TZID=America/Detroit:20270407T190000
+SUMMARY:Civil Rights Board — City of Kalamazoo
+LOCATION:Crosstown Community Room, Second Floor, 150 E Crosstown Pkwy
+END:VEVENT
+BEGIN:VEVENT
+UID:PC-2027-04-07@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270407T190000
+DTEND;TZID=America/Detroit:20270407T210000
+SUMMARY:Planning Commission — City of Kalamazoo
+LOCATION:City Commission Chambers, City Hall Second Floor, 241 W South St
+END:VEVENT
+BEGIN:VEVENT
+UID:ZBA-2027-04-08@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270408T190000
+DTEND;TZID=America/Detroit:20270408T210000
+SUMMARY:Zoning Board of Appeals — City of Kalamazoo
+LOCATION:City Commission Chambers, City Hall Second Floor, 241 W South St
+END:VEVENT
+BEGIN:VEVENT
 UID:CPSRAB-2027-04-13@kalamazoocity-boards
 DTSTART;TZID=America/Detroit:20270413T180000
 DTEND;TZID=America/Detroit:20270413T200000
 SUMMARY:Citizens Public Safety Review and Appeal Board — City of Kalamazoo
 LOCATION:City Commission Chambers, City Hall Second Floor, 241 W South St
+END:VEVENT
+BEGIN:VEVENT
+UID:NCBDA-2027-04-15@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270415T180000
+DTEND;TZID=America/Detroit:20270415T190000
+SUMMARY:Northside Cultural Business District Authority Board — City of Kalamazoo
+LOCATION:Northside Association for Community Development, 612 N Park St
+END:VEVENT
+BEGIN:VEVENT
+UID:DDA-2027-04-19@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270419T150000
+DTEND;TZID=America/Detroit:20270419T170000
+SUMMARY:Downtown Development Authority Board — City of Kalamazoo
+LOCATION:City Hall, 241 W South St
+END:VEVENT
+BEGIN:VEVENT
+UID:DEGA-2027-04-19@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270419T150000
+DTEND;TZID=America/Detroit:20270419T170000
+SUMMARY:Downtown Economic Growth Authority Board — City of Kalamazoo
+LOCATION:City Hall, 241 W South St
+END:VEVENT
+BEGIN:VEVENT
+UID:HDC-2027-04-20@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270420T170000
+DTEND;TZID=America/Detroit:20270420T190000
+SUMMARY:Historic District Commission — City of Kalamazoo
+LOCATION:City Commission Chambers, City Hall Second Floor, 241 W South St
+END:VEVENT
+BEGIN:VEVENT
+UID:NFP-2027-04-27@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270427T160000
+DTEND;TZID=America/Detroit:20270427T180000
+SUMMARY:Natural Features Protection Review Board — City of Kalamazoo
+LOCATION:Crosstown Community Rooms, 2nd floor, 150 E Crosstown Parkway
+END:VEVENT
+BEGIN:VEVENT
+UID:PC-2027-05-06@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270506T190000
+DTEND;TZID=America/Detroit:20270506T210000
+SUMMARY:Planning Commission — City of Kalamazoo
+LOCATION:City Commission Chambers, City Hall Second Floor, 241 W South St
+END:VEVENT
+BEGIN:VEVENT
+UID:DDA-2027-05-10@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270510T150000
+DTEND;TZID=America/Detroit:20270510T170000
+SUMMARY:Downtown Development Authority Board — City of Kalamazoo
+LOCATION:City Hall, 241 W South St
+END:VEVENT
+BEGIN:VEVENT
+UID:DEGA-2027-05-10@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270510T150000
+DTEND;TZID=America/Detroit:20270510T170000
+SUMMARY:Downtown Economic Growth Authority Board — City of Kalamazoo
+LOCATION:City Hall, 241 W South St
 END:VEVENT
 BEGIN:VEVENT
 UID:CPSRAB-2027-05-11@kalamazoocity-boards
@@ -84,10 +288,66 @@ SUMMARY:Citizens Public Safety Review and Appeal Board — City of Kalamazoo
 LOCATION:City Commission Chambers, City Hall Second Floor, 241 W South St
 END:VEVENT
 BEGIN:VEVENT
+UID:ZBA-2027-05-13@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270513T190000
+DTEND;TZID=America/Detroit:20270513T210000
+SUMMARY:Zoning Board of Appeals — City of Kalamazoo
+LOCATION:City Commission Chambers, City Hall Second Floor, 241 W South St
+END:VEVENT
+BEGIN:VEVENT
+UID:HDC-2027-05-18@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270518T170000
+DTEND;TZID=America/Detroit:20270518T190000
+SUMMARY:Historic District Commission — City of Kalamazoo
+LOCATION:City Commission Chambers, City Hall Second Floor, 241 W South St
+END:VEVENT
+BEGIN:VEVENT
+UID:NFP-2027-05-25@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270525T160000
+DTEND;TZID=America/Detroit:20270525T180000
+SUMMARY:Natural Features Protection Review Board — City of Kalamazoo
+LOCATION:Crosstown Community Rooms, 2nd floor, 150 E Crosstown Parkway
+END:VEVENT
+BEGIN:VEVENT
+UID:CRB-2027-06-02@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270602T170000
+DTEND;TZID=America/Detroit:20270602T190000
+SUMMARY:Civil Rights Board — City of Kalamazoo
+LOCATION:Crosstown Community Room, Second Floor, 150 E Crosstown Pkwy
+END:VEVENT
+BEGIN:VEVENT
+UID:PC-2027-06-03@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270603T190000
+DTEND;TZID=America/Detroit:20270603T210000
+SUMMARY:Planning Commission — City of Kalamazoo
+LOCATION:City Commission Chambers, City Hall Second Floor, 241 W South St
+END:VEVENT
+BEGIN:VEVENT
 UID:CPSRAB-2027-06-08@kalamazoocity-boards
 DTSTART;TZID=America/Detroit:20270608T180000
 DTEND;TZID=America/Detroit:20270608T200000
 SUMMARY:Citizens Public Safety Review and Appeal Board — City of Kalamazoo
 LOCATION:City Commission Chambers, City Hall Second Floor, 241 W South St
+END:VEVENT
+BEGIN:VEVENT
+UID:ZBA-2027-06-10@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270610T190000
+DTEND;TZID=America/Detroit:20270610T210000
+SUMMARY:Zoning Board of Appeals — City of Kalamazoo
+LOCATION:City Commission Chambers, City Hall Second Floor, 241 W South St
+END:VEVENT
+BEGIN:VEVENT
+UID:HDC-2027-06-15@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270615T170000
+DTEND;TZID=America/Detroit:20270615T190000
+SUMMARY:Historic District Commission — City of Kalamazoo
+LOCATION:City Commission Chambers, City Hall Second Floor, 241 W South St
+END:VEVENT
+BEGIN:VEVENT
+UID:NCBDA-2027-06-17@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270617T180000
+DTEND;TZID=America/Detroit:20270617T190000
+SUMMARY:Northside Cultural Business District Authority Board — City of Kalamazoo
+LOCATION:Northside Association for Community Development, 612 N Park St
 END:VEVENT
 END:VCALENDAR

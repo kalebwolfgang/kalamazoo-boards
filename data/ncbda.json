@@ -4,7 +4,25 @@
     "time": "6:00 PM – 7:00 PM",
     "location": "Northside Association for Community Development, 612 N Park St"
   },
-  "upcoming_meetings": [],
+  "upcoming_meetings": [
+    {
+      "date": "2027-02-18",
+      "display": "Thursday, February 18, 2027",
+      "time": "6:00 PM – 7:00 PM",
+      "notOnCityCalendar": true
+    },
+    {
+      "date": "2027-04-15",
+      "display": "Thursday, April 15, 2027",
+      "time": "6:00 PM – 7:00 PM",
+      "notOnCityCalendar": true
+    },
+    {
+      "date": "2027-06-17",
+      "display": "Thursday, June 17, 2027",
+      "time": "6:00 PM – 7:00 PM"
+    }
+  ],
   "meetings": [
     {
       "date": "2026-12-17",

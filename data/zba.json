@@ -9,6 +9,33 @@
       "date": "2027-01-14",
       "display": "Thursday, January 14, 2027",
       "time": "07:00 PM – 09:00 PM"
+    },
+    {
+      "date": "2027-02-11",
+      "display": "Thursday, February 11, 2027",
+      "time": "07:00 PM – 09:00 PM",
+      "notOnCityCalendar": true
+    },
+    {
+      "date": "2027-03-11",
+      "display": "Thursday, March 11, 2027",
+      "time": "07:00 PM – 09:00 PM",
+      "notOnCityCalendar": true
+    },
+    {
+      "date": "2027-04-08",
+      "display": "Thursday, April 8, 2027",
+      "time": "07:00 PM – 09:00 PM"
+    },
+    {
+      "date": "2027-05-13",
+      "display": "Thursday, May 13, 2027",
+      "time": "07:00 PM – 09:00 PM"
+    },
+    {
+      "date": "2027-06-10",
+      "display": "Thursday, June 10, 2027",
+      "time": "07:00 PM – 09:00 PM"
     }
   ],
   "meetings": [
