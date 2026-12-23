@@ -23,22 +23,22 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:CRB-2027-02-03@kalamazoocity-boards
 DTSTART;TZID=America/Detroit:20270203T170000
-DTEND;TZID=America/Detroit:20270203T190000
+DTEND;TZID=America/Detroit:20270203T180000
 SUMMARY:Civil Rights Board — City of Kalamazoo
-LOCATION:Crosstown Community Room, Second Floor, 150 E Crosstown Pkwy
+LOCATION:Crosstown Center, 150 E Crosstown Pkwy
 END:VEVENT
 BEGIN:VEVENT
 UID:CRB-2027-04-07@kalamazoocity-boards
 DTSTART;TZID=America/Detroit:20270407T170000
-DTEND;TZID=America/Detroit:20270407T190000
+DTEND;TZID=America/Detroit:20270407T180000
 SUMMARY:Civil Rights Board — City of Kalamazoo
-LOCATION:Crosstown Community Room, Second Floor, 150 E Crosstown Pkwy
+LOCATION:Crosstown Center, 150 E Crosstown Pkwy
 END:VEVENT
 BEGIN:VEVENT
 UID:CRB-2027-06-02@kalamazoocity-boards
 DTSTART;TZID=America/Detroit:20270602T170000
-DTEND;TZID=America/Detroit:20270602T190000
+DTEND;TZID=America/Detroit:20270602T180000
 SUMMARY:Civil Rights Board — City of Kalamazoo
-LOCATION:Crosstown Community Room, Second Floor, 150 E Crosstown Pkwy
+LOCATION:Crosstown Center, 150 E Crosstown Pkwy
 END:VEVENT
 END:VCALENDAR

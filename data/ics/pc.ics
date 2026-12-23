@@ -26,41 +26,41 @@ STATUS:CANCELLED
 DTSTART;TZID=America/Detroit:20270107T190000
 DTEND;TZID=America/Detroit:20270107T210000
 SUMMARY:Planning Commission — City of Kalamazoo
-LOCATION:City Commission Chambers, City Hall Second Floor, 241 W South St
+LOCATION:City Hall, 241 W South St
 END:VEVENT
 BEGIN:VEVENT
 UID:PC-2027-02-04@kalamazoocity-boards
 DTSTART;TZID=America/Detroit:20270204T190000
 DTEND;TZID=America/Detroit:20270204T210000
 SUMMARY:Planning Commission — City of Kalamazoo
-LOCATION:City Commission Chambers, City Hall Second Floor, 241 W South St
+LOCATION:City Hall, 241 W South St
 END:VEVENT
 BEGIN:VEVENT
 UID:PC-2027-03-04@kalamazoocity-boards
 DTSTART;TZID=America/Detroit:20270304T190000
 DTEND;TZID=America/Detroit:20270304T210000
 SUMMARY:Planning Commission — City of Kalamazoo
-LOCATION:City Commission Chambers, City Hall Second Floor, 241 W South St
+LOCATION:City Hall, 241 W South St
 END:VEVENT
 BEGIN:VEVENT
 UID:PC-2027-04-07@kalamazoocity-boards
 DTSTART;TZID=America/Detroit:20270407T190000
 DTEND;TZID=America/Detroit:20270407T210000
 SUMMARY:Planning Commission — City of Kalamazoo
-LOCATION:City Commission Chambers, City Hall Second Floor, 241 W South St
+LOCATION:City Hall, 241 W South St
 END:VEVENT
 BEGIN:VEVENT
 UID:PC-2027-05-06@kalamazoocity-boards
 DTSTART;TZID=America/Detroit:20270506T190000
 DTEND;TZID=America/Detroit:20270506T210000
 SUMMARY:Planning Commission — City of Kalamazoo
-LOCATION:City Commission Chambers, City Hall Second Floor, 241 W South St
+LOCATION:City Hall, 241 W South St
 END:VEVENT
 BEGIN:VEVENT
 UID:PC-2027-06-03@kalamazoocity-boards
 DTSTART;TZID=America/Detroit:20270603T190000
 DTEND;TZID=America/Detroit:20270603T210000
 SUMMARY:Planning Commission — City of Kalamazoo
-LOCATION:City Commission Chambers, City Hall Second Floor, 241 W South St
+LOCATION:City Hall, 241 W South St
 END:VEVENT
 END:VCALENDAR

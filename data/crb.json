@@ -1,26 +1,24 @@
 {
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-23",
   "metadata": {
-    "time": "5:00 PM",
-    "location": "Crosstown Community Room, Second Floor, 150 E Crosstown Pkwy"
+    "time": "05:00 PM – 06:00 PM",
+    "location": "Crosstown Center, 150 E Crosstown Pkwy"
   },
   "upcoming_meetings": [
     {
       "date": "2027-02-03",
       "display": "Wednesday, February 3, 2027",
-      "time": "5:00 PM",
-      "notOnCityCalendar": true
+      "time": "05:00 PM – 06:00 PM"
     },
     {
       "date": "2027-04-07",
       "display": "Wednesday, April 7, 2027",
-      "time": "5:00 PM",
-      "notOnCityCalendar": true
+      "time": "05:00 PM – 06:00 PM"
     },
     {
       "date": "2027-06-02",
       "display": "Wednesday, June 2, 2027",
-      "time": "5:00 PM"
+      "time": "05:00 PM – 06:00 PM"
     }
   ],
   "meetings": [

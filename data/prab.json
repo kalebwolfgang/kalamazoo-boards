@@ -1,10 +1,75 @@
 {
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-23",
   "metadata": {
-    "time": "5:30 PM – 7:30 PM",
+    "time": "05:30 PM – 07:30 PM",
     "location": "TBD"
   },
-  "upcoming_meetings": [],
+  "upcoming_meetings": [
+    {
+      "date": "2027-01-05",
+      "display": "Tuesday, January 5, 2027",
+      "time": "05:30 PM – 07:30 PM"
+    },
+    {
+      "date": "2027-02-02",
+      "display": "Tuesday, February 2, 2027",
+      "time": "05:30 PM – 07:30 PM"
+    },
+    {
+      "date": "2027-03-02",
+      "display": "Tuesday, March 2, 2027",
+      "time": "05:30 PM – 07:30 PM"
+    },
+    {
+      "date": "2027-04-06",
+      "display": "Tuesday, April 6, 2027",
+      "time": "05:30 PM – 07:30 PM"
+    },
+    {
+      "date": "2027-05-04",
+      "display": "Tuesday, May 4, 2027",
+      "time": "05:30 PM – 07:30 PM",
+      "location": "Axtell Creek Park, 530 Crosstown Pky"
+    },
+    {
+      "date": "2027-06-08",
+      "display": "Tuesday, June 8, 2027",
+      "time": "05:30 PM – 07:30 PM",
+      "location": "Blanche Hull Park, 4225 S Burdick St"
+    },
+    {
+      "date": "2027-07-13",
+      "display": "Tuesday, July 13, 2027",
+      "time": "05:30 PM – 07:30 PM",
+      "location": "Crane Park, 2001 S Westnedge Ave"
+    },
+    {
+      "date": "2027-08-03",
+      "display": "Tuesday, August 3, 2027",
+      "time": "05:30 PM – 07:30 PM",
+      "location": "Emerald Drive Park, 4131 Pennwway St"
+    },
+    {
+      "date": "2027-09-14",
+      "display": "Tuesday, September 14, 2027",
+      "time": "05:30 PM – 07:30 PM"
+    },
+    {
+      "date": "2027-10-05",
+      "display": "Tuesday, October 5, 2027",
+      "time": "05:30 PM – 07:30 PM"
+    },
+    {
+      "date": "2027-11-04",
+      "display": "Thursday, November 4, 2027",
+      "time": "05:30 PM – 07:30 PM"
+    },
+    {
+      "date": "2027-12-07",
+      "display": "Tuesday, December 7, 2027",
+      "time": "05:30 PM – 07:30 PM"
+    }
+  ],
   "meetings": [
     {
       "date": "2026-12-08",
