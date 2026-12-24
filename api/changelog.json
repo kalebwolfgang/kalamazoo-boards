@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-23T19:51:49.243334+00:00",
-  "runId": "cdd4d27b",
+  "timestamp": "2026-12-24T08:10:30.560180+00:00",
+  "runId": "b514609b",
   "validationPassed": true,
   "changes": [
     {
@@ -21,12 +21,12 @@
     {
       "board": "dda",
       "meetings": 45,
-      "upcoming": 5
+      "upcoming": 6
     },
     {
       "board": "dega",
       "meetings": 48,
-      "upcoming": 5
+      "upcoming": 6
     },
     {
       "board": "edc",
