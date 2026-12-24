@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "meetings": [
     {
       "date": "2026-11-03",
@@ -782,6 +782,22 @@
       "location": "Northside Association for Community Development, 612 N Park St",
       "abbr": "NCBDA",
       "name": "Northside Cultural Business District Authority Board"
+    },
+    {
+      "date": "2027-06-21",
+      "display": "Monday, June 21, 2027",
+      "time": "03:00 PM – 05:00 PM",
+      "location": "City Hall, 241 W South St",
+      "abbr": "DDA",
+      "name": "Downtown Development Authority Board"
+    },
+    {
+      "date": "2027-06-21",
+      "display": "Monday, June 21, 2027",
+      "time": "03:00 PM – 05:00 PM",
+      "location": "City Hall, 241 W South St",
+      "abbr": "DEGA",
+      "name": "Downtown Economic Growth Authority Board"
     },
     {
       "date": "2027-07-13",
