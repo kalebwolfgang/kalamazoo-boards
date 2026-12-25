@@ -55,4 +55,11 @@ DTEND;TZID=America/Detroit:20270525T180000
 SUMMARY:Natural Features Protection Review Board — City of Kalamazoo
 LOCATION:Crosstown Community Rooms, 2nd floor, 150 E Crosstown Parkway
 END:VEVENT
+BEGIN:VEVENT
+UID:NFP-2027-06-22@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270622T160000
+DTEND;TZID=America/Detroit:20270622T180000
+SUMMARY:Natural Features Protection Review Board — City of Kalamazoo
+LOCATION:Crosstown Center, 150 E Crosstown Parkway
+END:VEVENT
 END:VCALENDAR
