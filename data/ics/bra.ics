@@ -1,0 +1,58 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//City of Kalamazoo Boards & Commissions//EN
+X-WR-CALNAME:Brownfield Redevelopment Authority Board
+X-WR-CALDESC:Public meetings of all City of Kalamazoo boards and commissions
+BEGIN:VTIMEZONE
+TZID:America/Detroit
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYDAY=2SU;BYMONTH=3
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYDAY=1SU;BYMONTH=11
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:BRA-2027-01-21@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270121T074500
+DTEND;TZID=America/Detroit:20270121T093000
+SUMMARY:Brownfield Redevelopment Authority Board — City of Kalamazoo
+LOCATION:Community Planning & Economic Development Offices, 150 E Crosstown Pkwy
+END:VEVENT
+BEGIN:VEVENT
+UID:BRA-2027-02-18@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270218T074500
+DTEND;TZID=America/Detroit:20270218T093000
+SUMMARY:Brownfield Redevelopment Authority Board — City of Kalamazoo
+LOCATION:Community Planning & Economic Development Offices, 150 E Crosstown Pkwy
+END:VEVENT
+BEGIN:VEVENT
+UID:BRA-2027-03-18@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270318T074500
+DTEND;TZID=America/Detroit:20270318T093000
+SUMMARY:Brownfield Redevelopment Authority Board — City of Kalamazoo
+LOCATION:Community Planning & Economic Development Offices, 150 E Crosstown Pkwy
+END:VEVENT
+BEGIN:VEVENT
+UID:BRA-2027-04-15@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270415T074500
+DTEND;TZID=America/Detroit:20270415T093000
+SUMMARY:Brownfield Redevelopment Authority Board — City of Kalamazoo
+LOCATION:Community Planning & Economic Development Offices, 150 E Crosstown Pkwy
+END:VEVENT
+BEGIN:VEVENT
+UID:BRA-2027-05-20@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270520T074500
+DTEND;TZID=America/Detroit:20270520T093000
+SUMMARY:Brownfield Redevelopment Authority Board — City of Kalamazoo
+LOCATION:Community Planning & Economic Development Offices, 150 E Crosstown Pkwy
+END:VEVENT
+END:VCALENDAR

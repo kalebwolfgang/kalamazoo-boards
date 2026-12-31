@@ -71,6 +71,20 @@ SUMMARY:Historic District Commission — City of Kalamazoo
 LOCATION:City Commission Chambers, City Hall Second Floor, 241 W South St
 END:VEVENT
 BEGIN:VEVENT
+UID:BRA-2027-01-21@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270121T074500
+DTEND;TZID=America/Detroit:20270121T093000
+SUMMARY:Brownfield Redevelopment Authority Board — City of Kalamazoo
+LOCATION:Community Planning & Economic Development Offices, 150 E Crosstown Pkwy
+END:VEVENT
+BEGIN:VEVENT
+UID:EDC-2027-01-21@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270121T074500
+DTEND;TZID=America/Detroit:20270121T093000
+SUMMARY:Economic Development Corporation Board — City of Kalamazoo
+LOCATION:Community Planning & Economic Development Offices, 150 E Crosstown Pkwy
+END:VEVENT
+BEGIN:VEVENT
 UID:NFP-2027-01-26@kalamazoocity-boards
 DTSTART;TZID=America/Detroit:20270126T160000
 DTEND;TZID=America/Detroit:20270126T180000
@@ -97,6 +111,13 @@ DTSTART;TZID=America/Detroit:20270204T190000
 DTEND;TZID=America/Detroit:20270204T210000
 SUMMARY:Planning Commission — City of Kalamazoo
 LOCATION:City Hall, 241 W South St
+END:VEVENT
+BEGIN:VEVENT
+UID:TRE-2027-02-04@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270204T140000
+DTEND;TZID=America/Detroit:20270204T160000
+SUMMARY:Tree Committee — City of Kalamazoo
+LOCATION:City of Kalamazoo Stockbridge Facility, 415 E Stockbridge Ave
 END:VEVENT
 BEGIN:VEVENT
 UID:CPSRAB-2027-02-09@kalamazoocity-boards
@@ -134,6 +155,20 @@ SUMMARY:Historic District Commission — City of Kalamazoo
 LOCATION:City Commission Chambers, City Hall Second Floor, 241 W South St
 END:VEVENT
 BEGIN:VEVENT
+UID:BRA-2027-02-18@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270218T074500
+DTEND;TZID=America/Detroit:20270218T093000
+SUMMARY:Brownfield Redevelopment Authority Board — City of Kalamazoo
+LOCATION:Community Planning & Economic Development Offices, 150 E Crosstown Pkwy
+END:VEVENT
+BEGIN:VEVENT
+UID:EDC-2027-02-18@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270218T074500
+DTEND;TZID=America/Detroit:20270218T093000
+SUMMARY:Economic Development Corporation Board — City of Kalamazoo
+LOCATION:Community Planning & Economic Development Offices, 150 E Crosstown Pkwy
+END:VEVENT
+BEGIN:VEVENT
 UID:NCBDA-2027-02-18@kalamazoocity-boards
 DTSTART;TZID=America/Detroit:20270218T180000
 DTEND;TZID=America/Detroit:20270218T190000
@@ -148,6 +183,13 @@ SUMMARY:Natural Features Protection Review Board — City of Kalamazoo
 LOCATION:Crosstown Community Rooms, 2nd floor, 150 E Crosstown Parkway
 END:VEVENT
 BEGIN:VEVENT
+UID:RIC-2027-02-24@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270224T110000
+DTEND;TZID=America/Detroit:20270224T120000
+SUMMARY:Investment Committee of the Retirement System — City of Kalamazoo
+LOCATION:W.E. Upjohn, 300 S Westnedge Ave
+END:VEVENT
+BEGIN:VEVENT
 UID:PRAB-2027-03-02@kalamazoocity-boards
 DTSTART;TZID=America/Detroit:20270302T173000
 DTEND;TZID=America/Detroit:20270302T193000
@@ -160,6 +202,13 @@ DTSTART;TZID=America/Detroit:20270304T190000
 DTEND;TZID=America/Detroit:20270304T210000
 SUMMARY:Planning Commission — City of Kalamazoo
 LOCATION:City Hall, 241 W South St
+END:VEVENT
+BEGIN:VEVENT
+UID:TRE-2027-03-04@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270304T140000
+DTEND;TZID=America/Detroit:20270304T160000
+SUMMARY:Tree Committee — City of Kalamazoo
+LOCATION:City of Kalamazoo Stockbridge Facility, 415 E Stockbridge Ave
 END:VEVENT
 BEGIN:VEVENT
 UID:CPSRAB-2027-03-09@kalamazoocity-boards
@@ -197,11 +246,32 @@ SUMMARY:Historic District Commission — City of Kalamazoo
 LOCATION:City Commission Chambers, City Hall Second Floor, 241 W South St
 END:VEVENT
 BEGIN:VEVENT
+UID:BRA-2027-03-18@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270318T074500
+DTEND;TZID=America/Detroit:20270318T093000
+SUMMARY:Brownfield Redevelopment Authority Board — City of Kalamazoo
+LOCATION:Community Planning & Economic Development Offices, 150 E Crosstown Pkwy
+END:VEVENT
+BEGIN:VEVENT
+UID:EDC-2027-03-18@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270318T074500
+DTEND;TZID=America/Detroit:20270318T093000
+SUMMARY:Economic Development Corporation Board — City of Kalamazoo
+LOCATION:Community Planning & Economic Development Offices, 150 E Crosstown Pkwy
+END:VEVENT
+BEGIN:VEVENT
 UID:NFP-2027-03-23@kalamazoocity-boards
 DTSTART;TZID=America/Detroit:20270323T160000
 DTEND;TZID=America/Detroit:20270323T180000
 SUMMARY:Natural Features Protection Review Board — City of Kalamazoo
 LOCATION:Crosstown Community Rooms, 2nd floor, 150 E Crosstown Parkway
+END:VEVENT
+BEGIN:VEVENT
+UID:TRE-2027-04-01@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270401T140000
+DTEND;TZID=America/Detroit:20270401T160000
+SUMMARY:Tree Committee — City of Kalamazoo
+LOCATION:City of Kalamazoo Stockbridge Facility, 415 E Stockbridge Ave
 END:VEVENT
 BEGIN:VEVENT
 UID:PRAB-2027-04-06@kalamazoocity-boards
@@ -237,6 +307,20 @@ DTSTART;TZID=America/Detroit:20270413T180000
 DTEND;TZID=America/Detroit:20270413T200000
 SUMMARY:Citizens Public Safety Review and Appeal Board — City of Kalamazoo
 LOCATION:City Commission Chambers, City Hall Second Floor, 241 W South St
+END:VEVENT
+BEGIN:VEVENT
+UID:BRA-2027-04-15@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270415T074500
+DTEND;TZID=America/Detroit:20270415T093000
+SUMMARY:Brownfield Redevelopment Authority Board — City of Kalamazoo
+LOCATION:Community Planning & Economic Development Offices, 150 E Crosstown Pkwy
+END:VEVENT
+BEGIN:VEVENT
+UID:EDC-2027-04-15@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270415T074500
+DTEND;TZID=America/Detroit:20270415T093000
+SUMMARY:Economic Development Corporation Board — City of Kalamazoo
+LOCATION:Community Planning & Economic Development Offices, 150 E Crosstown Pkwy
 END:VEVENT
 BEGIN:VEVENT
 UID:NCBDA-2027-04-15@kalamazoocity-boards
@@ -288,6 +372,13 @@ SUMMARY:Planning Commission — City of Kalamazoo
 LOCATION:City Hall, 241 W South St
 END:VEVENT
 BEGIN:VEVENT
+UID:TRE-2027-05-06@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270506T140000
+DTEND;TZID=America/Detroit:20270506T160000
+SUMMARY:Tree Committee — City of Kalamazoo
+LOCATION:City of Kalamazoo Stockbridge Facility, 415 E Stockbridge Ave
+END:VEVENT
+BEGIN:VEVENT
 UID:DDA-2027-05-10@kalamazoocity-boards
 DTSTART;TZID=America/Detroit:20270510T150000
 DTEND;TZID=America/Detroit:20270510T160000
@@ -323,11 +414,32 @@ SUMMARY:Historic District Commission — City of Kalamazoo
 LOCATION:City Commission Chambers, City Hall Second Floor, 241 W South St
 END:VEVENT
 BEGIN:VEVENT
+UID:BRA-2027-05-20@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270520T074500
+DTEND;TZID=America/Detroit:20270520T093000
+SUMMARY:Brownfield Redevelopment Authority Board — City of Kalamazoo
+LOCATION:Community Planning & Economic Development Offices, 150 E Crosstown Pkwy
+END:VEVENT
+BEGIN:VEVENT
+UID:EDC-2027-05-20@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270520T074500
+DTEND;TZID=America/Detroit:20270520T093000
+SUMMARY:Economic Development Corporation Board — City of Kalamazoo
+LOCATION:Community Planning & Economic Development Offices, 150 E Crosstown Pkwy
+END:VEVENT
+BEGIN:VEVENT
 UID:NFP-2027-05-25@kalamazoocity-boards
 DTSTART;TZID=America/Detroit:20270525T160000
 DTEND;TZID=America/Detroit:20270525T180000
 SUMMARY:Natural Features Protection Review Board — City of Kalamazoo
 LOCATION:Crosstown Community Rooms, 2nd floor, 150 E Crosstown Parkway
+END:VEVENT
+BEGIN:VEVENT
+UID:RIC-2027-05-26@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270526T110000
+DTEND;TZID=America/Detroit:20270526T120000
+SUMMARY:Investment Committee of the Retirement System — City of Kalamazoo
+LOCATION:W.E. Upjohn, 300 S Westnedge Ave
 END:VEVENT
 BEGIN:VEVENT
 UID:CRB-2027-06-02@kalamazoocity-boards
@@ -342,6 +454,13 @@ DTSTART;TZID=America/Detroit:20270603T190000
 DTEND;TZID=America/Detroit:20270603T210000
 SUMMARY:Planning Commission — City of Kalamazoo
 LOCATION:City Hall, 241 W South St
+END:VEVENT
+BEGIN:VEVENT
+UID:TRE-2027-06-03@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270603T140000
+DTEND;TZID=America/Detroit:20270603T160000
+SUMMARY:Tree Committee — City of Kalamazoo
+LOCATION:City of Kalamazoo Stockbridge Facility, 415 E Stockbridge Ave
 END:VEVENT
 BEGIN:VEVENT
 UID:CPSRAB-2027-06-08@kalamazoocity-boards
@@ -400,6 +519,13 @@ SUMMARY:Natural Features Protection Review Board — City of Kalamazoo
 LOCATION:Crosstown Center, 150 E Crosstown Parkway
 END:VEVENT
 BEGIN:VEVENT
+UID:TRE-2027-07-01@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270701T140000
+DTEND;TZID=America/Detroit:20270701T160000
+SUMMARY:Tree Committee — City of Kalamazoo
+LOCATION:City of Kalamazoo Stockbridge Facility, 415 E Stockbridge Ave
+END:VEVENT
+BEGIN:VEVENT
 UID:PRAB-2027-07-13@kalamazoocity-boards
 DTSTART;TZID=America/Detroit:20270713T173000
 DTEND;TZID=America/Detroit:20270713T193000
@@ -412,6 +538,27 @@ DTSTART;TZID=America/Detroit:20270803T173000
 DTEND;TZID=America/Detroit:20270803T193000
 SUMMARY:Parks and Recreation Advisory Board — City of Kalamazoo
 LOCATION:Emerald Drive Park, 4131 Pennwway St
+END:VEVENT
+BEGIN:VEVENT
+UID:TRE-2027-08-05@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270805T140000
+DTEND;TZID=America/Detroit:20270805T160000
+SUMMARY:Tree Committee — City of Kalamazoo
+LOCATION:City of Kalamazoo Stockbridge Facility, 415 E Stockbridge Ave
+END:VEVENT
+BEGIN:VEVENT
+UID:RIC-2027-08-25@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270825T110000
+DTEND;TZID=America/Detroit:20270825T120000
+SUMMARY:Investment Committee of the Retirement System — City of Kalamazoo
+LOCATION:W.E. Upjohn, 300 S Westnedge Ave
+END:VEVENT
+BEGIN:VEVENT
+UID:TRE-2027-09-02@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270902T140000
+DTEND;TZID=America/Detroit:20270902T160000
+SUMMARY:Tree Committee — City of Kalamazoo
+LOCATION:City of Kalamazoo Stockbridge Facility, 415 E Stockbridge Ave
 END:VEVENT
 BEGIN:VEVENT
 UID:PRAB-2027-09-14@kalamazoocity-boards
@@ -428,11 +575,39 @@ SUMMARY:Parks and Recreation Advisory Board — City of Kalamazoo
 LOCATION:Community Room, Mayors' Riverfront Park
 END:VEVENT
 BEGIN:VEVENT
+UID:TRE-2027-10-07@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20271007T140000
+DTEND;TZID=America/Detroit:20271007T160000
+SUMMARY:Tree Committee — City of Kalamazoo
+LOCATION:City of Kalamazoo Stockbridge Facility, 415 E Stockbridge Ave
+END:VEVENT
+BEGIN:VEVENT
 UID:PRAB-2027-11-04@kalamazoocity-boards
 DTSTART;TZID=America/Detroit:20271104T173000
 DTEND;TZID=America/Detroit:20271104T193000
 SUMMARY:Parks and Recreation Advisory Board — City of Kalamazoo
 LOCATION:Community Room, Mayors' Riverfront Park
+END:VEVENT
+BEGIN:VEVENT
+UID:TRE-2027-11-04@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20271104T140000
+DTEND;TZID=America/Detroit:20271104T160000
+SUMMARY:Tree Committee — City of Kalamazoo
+LOCATION:City of Kalamazoo Stockbridge Facility, 415 E Stockbridge Ave
+END:VEVENT
+BEGIN:VEVENT
+UID:RIC-2027-12-01@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20271201T110000
+DTEND;TZID=America/Detroit:20271201T120000
+SUMMARY:Investment Committee of the Retirement System — City of Kalamazoo
+LOCATION:W.E. Upjohn, 300 S Westnedge Ave
+END:VEVENT
+BEGIN:VEVENT
+UID:TRE-2027-12-02@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20271202T140000
+DTEND;TZID=America/Detroit:20271202T160000
+SUMMARY:Tree Committee — City of Kalamazoo
+LOCATION:City of Kalamazoo Stockbridge Facility, 415 E Stockbridge Ave
 END:VEVENT
 BEGIN:VEVENT
 UID:PRAB-2027-12-07@kalamazoocity-boards

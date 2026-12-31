@@ -4,7 +4,28 @@
     "time": "11:00 AM – 12:00 PM",
     "location": "W.E. Upjohn, 300 S Westnedge Ave"
   },
-  "upcoming_meetings": [],
+  "upcoming_meetings": [
+    {
+      "date": "2027-02-24",
+      "display": "Wednesday, February 24, 2027",
+      "time": "11:00 AM – 12:00 PM"
+    },
+    {
+      "date": "2027-05-26",
+      "display": "Wednesday, May 26, 2027",
+      "time": "11:00 AM – 12:00 PM"
+    },
+    {
+      "date": "2027-08-25",
+      "display": "Wednesday, August 25, 2027",
+      "time": "11:00 AM – 12:00 PM"
+    },
+    {
+      "date": "2027-12-01",
+      "display": "Wednesday, December 1, 2027",
+      "time": "11:00 AM – 12:00 PM"
+    }
+  ],
   "meetings": [
     {
       "date": "2026-12-02",

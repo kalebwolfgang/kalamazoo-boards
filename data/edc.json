@@ -1,11 +1,37 @@
 {
   "last_updated": "2026-12-31",
   "metadata": {
-    "time": "7:45 AM – 9:30 AM",
+    "time": "07:45 AM – 09:30 AM",
     "location": "Community Planning & Economic Development Offices, 150 E Crosstown Pkwy",
     "session_note": "BRA meets immediately following"
   },
-  "upcoming_meetings": [],
+  "upcoming_meetings": [
+    {
+      "date": "2027-01-21",
+      "display": "Thursday, January 21, 2027",
+      "time": "07:45 AM – 09:30 AM"
+    },
+    {
+      "date": "2027-02-18",
+      "display": "Thursday, February 18, 2027",
+      "time": "07:45 AM – 09:30 AM"
+    },
+    {
+      "date": "2027-03-18",
+      "display": "Thursday, March 18, 2027",
+      "time": "07:45 AM – 09:30 AM"
+    },
+    {
+      "date": "2027-04-15",
+      "display": "Thursday, April 15, 2027",
+      "time": "07:45 AM – 09:30 AM"
+    },
+    {
+      "date": "2027-05-20",
+      "display": "Thursday, May 20, 2027",
+      "time": "07:45 AM – 09:30 AM"
+    }
+  ],
   "meetings": [
     {
       "date": "2026-12-17",

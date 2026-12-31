@@ -432,6 +432,22 @@
       "name": "Historic District Commission"
     },
     {
+      "date": "2027-01-21",
+      "display": "Thursday, January 21, 2027",
+      "time": "07:45 AM – 09:30 AM",
+      "location": "Community Planning & Economic Development Offices, 150 E Crosstown Pkwy",
+      "abbr": "BRA",
+      "name": "Brownfield Redevelopment Authority Board"
+    },
+    {
+      "date": "2027-01-21",
+      "display": "Thursday, January 21, 2027",
+      "time": "07:45 AM – 09:30 AM",
+      "location": "Community Planning & Economic Development Offices, 150 E Crosstown Pkwy",
+      "abbr": "EDC",
+      "name": "Economic Development Corporation Board"
+    },
+    {
       "date": "2027-01-26",
       "display": "Tuesday, January 26, 2027",
       "time": "04:00 PM – 06:00 PM",
@@ -464,13 +480,20 @@
       "name": "Planning Commission"
     },
     {
+      "date": "2027-02-04",
+      "display": "Thursday, February 4, 2027",
+      "time": "02:00 PM – 04:00 PM",
+      "location": "City of Kalamazoo Stockbridge Facility, 415 E Stockbridge Ave",
+      "abbr": "TRE",
+      "name": "Tree Committee"
+    },
+    {
       "date": "2027-02-09",
       "display": "Tuesday, February 9, 2027",
       "time": "06:00 PM – 08:00 PM",
       "location": "City Commission Chambers, City Hall Second Floor, 241 W South St",
       "abbr": "CPSRAB",
-      "name": "Citizens Public Safety Review and Appeal Board",
-      "notOnCityCalendar": true
+      "name": "Citizens Public Safety Review and Appeal Board"
     },
     {
       "date": "2027-02-11",
@@ -507,6 +530,22 @@
     {
       "date": "2027-02-18",
       "display": "Thursday, February 18, 2027",
+      "time": "07:45 AM – 09:30 AM",
+      "location": "Community Planning & Economic Development Offices, 150 E Crosstown Pkwy",
+      "abbr": "BRA",
+      "name": "Brownfield Redevelopment Authority Board"
+    },
+    {
+      "date": "2027-02-18",
+      "display": "Thursday, February 18, 2027",
+      "time": "07:45 AM – 09:30 AM",
+      "location": "Community Planning & Economic Development Offices, 150 E Crosstown Pkwy",
+      "abbr": "EDC",
+      "name": "Economic Development Corporation Board"
+    },
+    {
+      "date": "2027-02-18",
+      "display": "Thursday, February 18, 2027",
       "time": "06:00 PM – 07:00 PM",
       "location": "Northside Association for Community Development, 612 N Park St",
       "abbr": "NCBDA",
@@ -519,6 +558,14 @@
       "location": "Crosstown Community Rooms, 2nd floor, 150 E Crosstown Parkway",
       "abbr": "NFP",
       "name": "Natural Features Protection Review Board"
+    },
+    {
+      "date": "2027-02-24",
+      "display": "Wednesday, February 24, 2027",
+      "time": "11:00 AM – 12:00 PM",
+      "location": "W.E. Upjohn, 300 S Westnedge Ave",
+      "abbr": "RIC",
+      "name": "Investment Committee of the Retirement System"
     },
     {
       "date": "2027-03-02",
@@ -537,13 +584,20 @@
       "name": "Planning Commission"
     },
     {
+      "date": "2027-03-04",
+      "display": "Thursday, March 4, 2027",
+      "time": "02:00 PM – 04:00 PM",
+      "location": "City of Kalamazoo Stockbridge Facility, 415 E Stockbridge Ave",
+      "abbr": "TRE",
+      "name": "Tree Committee"
+    },
+    {
       "date": "2027-03-09",
       "display": "Tuesday, March 9, 2027",
       "time": "06:00 PM – 08:00 PM",
       "location": "City Commission Chambers, City Hall Second Floor, 241 W South St",
       "abbr": "CPSRAB",
-      "name": "Citizens Public Safety Review and Appeal Board",
-      "notOnCityCalendar": true
+      "name": "Citizens Public Safety Review and Appeal Board"
     },
     {
       "date": "2027-03-11",
@@ -578,12 +632,36 @@
       "name": "Historic District Commission"
     },
     {
+      "date": "2027-03-18",
+      "display": "Thursday, March 18, 2027",
+      "time": "07:45 AM – 09:30 AM",
+      "location": "Community Planning & Economic Development Offices, 150 E Crosstown Pkwy",
+      "abbr": "BRA",
+      "name": "Brownfield Redevelopment Authority Board"
+    },
+    {
+      "date": "2027-03-18",
+      "display": "Thursday, March 18, 2027",
+      "time": "07:45 AM – 09:30 AM",
+      "location": "Community Planning & Economic Development Offices, 150 E Crosstown Pkwy",
+      "abbr": "EDC",
+      "name": "Economic Development Corporation Board"
+    },
+    {
       "date": "2027-03-23",
       "display": "Tuesday, March 23, 2027",
       "time": "04:00 PM – 06:00 PM",
       "location": "Crosstown Community Rooms, 2nd floor, 150 E Crosstown Parkway",
       "abbr": "NFP",
       "name": "Natural Features Protection Review Board"
+    },
+    {
+      "date": "2027-04-01",
+      "display": "Thursday, April 1, 2027",
+      "time": "02:00 PM – 04:00 PM",
+      "location": "City of Kalamazoo Stockbridge Facility, 415 E Stockbridge Ave",
+      "abbr": "TRE",
+      "name": "Tree Committee"
     },
     {
       "date": "2027-04-06",
@@ -624,6 +702,22 @@
       "location": "City Commission Chambers, City Hall Second Floor, 241 W South St",
       "abbr": "CPSRAB",
       "name": "Citizens Public Safety Review and Appeal Board"
+    },
+    {
+      "date": "2027-04-15",
+      "display": "Thursday, April 15, 2027",
+      "time": "07:45 AM – 09:30 AM",
+      "location": "Community Planning & Economic Development Offices, 150 E Crosstown Pkwy",
+      "abbr": "BRA",
+      "name": "Brownfield Redevelopment Authority Board"
+    },
+    {
+      "date": "2027-04-15",
+      "display": "Thursday, April 15, 2027",
+      "time": "07:45 AM – 09:30 AM",
+      "location": "Community Planning & Economic Development Offices, 150 E Crosstown Pkwy",
+      "abbr": "EDC",
+      "name": "Economic Development Corporation Board"
     },
     {
       "date": "2027-04-15",
@@ -682,6 +776,14 @@
       "name": "Planning Commission"
     },
     {
+      "date": "2027-05-06",
+      "display": "Thursday, May 6, 2027",
+      "time": "02:00 PM – 04:00 PM",
+      "location": "City of Kalamazoo Stockbridge Facility, 415 E Stockbridge Ave",
+      "abbr": "TRE",
+      "name": "Tree Committee"
+    },
+    {
       "date": "2027-05-10",
       "display": "Monday, May 10, 2027",
       "time": "03:00 PM – 04:00 PM",
@@ -722,12 +824,36 @@
       "name": "Historic District Commission"
     },
     {
+      "date": "2027-05-20",
+      "display": "Thursday, May 20, 2027",
+      "time": "07:45 AM – 09:30 AM",
+      "location": "Community Planning & Economic Development Offices, 150 E Crosstown Pkwy",
+      "abbr": "BRA",
+      "name": "Brownfield Redevelopment Authority Board"
+    },
+    {
+      "date": "2027-05-20",
+      "display": "Thursday, May 20, 2027",
+      "time": "07:45 AM – 09:30 AM",
+      "location": "Community Planning & Economic Development Offices, 150 E Crosstown Pkwy",
+      "abbr": "EDC",
+      "name": "Economic Development Corporation Board"
+    },
+    {
       "date": "2027-05-25",
       "display": "Tuesday, May 25, 2027",
       "time": "04:00 PM – 06:00 PM",
       "location": "Crosstown Community Rooms, 2nd floor, 150 E Crosstown Parkway",
       "abbr": "NFP",
       "name": "Natural Features Protection Review Board"
+    },
+    {
+      "date": "2027-05-26",
+      "display": "Wednesday, May 26, 2027",
+      "time": "11:00 AM – 12:00 PM",
+      "location": "W.E. Upjohn, 300 S Westnedge Ave",
+      "abbr": "RIC",
+      "name": "Investment Committee of the Retirement System"
     },
     {
       "date": "2027-06-02",
@@ -744,6 +870,14 @@
       "location": "City Hall, 241 W South St",
       "abbr": "PC",
       "name": "Planning Commission"
+    },
+    {
+      "date": "2027-06-03",
+      "display": "Thursday, June 3, 2027",
+      "time": "02:00 PM – 04:00 PM",
+      "location": "City of Kalamazoo Stockbridge Facility, 415 E Stockbridge Ave",
+      "abbr": "TRE",
+      "name": "Tree Committee"
     },
     {
       "date": "2027-06-08",
@@ -810,6 +944,14 @@
       "name": "Natural Features Protection Review Board"
     },
     {
+      "date": "2027-07-01",
+      "display": "Thursday, July 1, 2027",
+      "time": "02:00 PM – 04:00 PM",
+      "location": "City of Kalamazoo Stockbridge Facility, 415 E Stockbridge Ave",
+      "abbr": "TRE",
+      "name": "Tree Committee"
+    },
+    {
       "date": "2027-07-13",
       "display": "Tuesday, July 13, 2027",
       "time": "05:30 PM – 07:30 PM",
@@ -824,6 +966,30 @@
       "location": "Emerald Drive Park, 4131 Pennwway St",
       "abbr": "PRAB",
       "name": "Parks and Recreation Advisory Board"
+    },
+    {
+      "date": "2027-08-05",
+      "display": "Thursday, August 5, 2027",
+      "time": "02:00 PM – 04:00 PM",
+      "location": "City of Kalamazoo Stockbridge Facility, 415 E Stockbridge Ave",
+      "abbr": "TRE",
+      "name": "Tree Committee"
+    },
+    {
+      "date": "2027-08-25",
+      "display": "Wednesday, August 25, 2027",
+      "time": "11:00 AM – 12:00 PM",
+      "location": "W.E. Upjohn, 300 S Westnedge Ave",
+      "abbr": "RIC",
+      "name": "Investment Committee of the Retirement System"
+    },
+    {
+      "date": "2027-09-02",
+      "display": "Thursday, September 2, 2027",
+      "time": "02:00 PM – 04:00 PM",
+      "location": "City of Kalamazoo Stockbridge Facility, 415 E Stockbridge Ave",
+      "abbr": "TRE",
+      "name": "Tree Committee"
     },
     {
       "date": "2027-09-14",
@@ -842,12 +1008,44 @@
       "name": "Parks and Recreation Advisory Board"
     },
     {
+      "date": "2027-10-07",
+      "display": "Thursday, October 7, 2027",
+      "time": "02:00 PM – 04:00 PM",
+      "location": "City of Kalamazoo Stockbridge Facility, 415 E Stockbridge Ave",
+      "abbr": "TRE",
+      "name": "Tree Committee"
+    },
+    {
       "date": "2027-11-04",
       "display": "Thursday, November 4, 2027",
       "time": "05:30 PM – 07:30 PM",
       "location": "Community Room, Mayors' Riverfront Park",
       "abbr": "PRAB",
       "name": "Parks and Recreation Advisory Board"
+    },
+    {
+      "date": "2027-11-04",
+      "display": "Thursday, November 4, 2027",
+      "time": "02:00 PM – 04:00 PM",
+      "location": "City of Kalamazoo Stockbridge Facility, 415 E Stockbridge Ave",
+      "abbr": "TRE",
+      "name": "Tree Committee"
+    },
+    {
+      "date": "2027-12-01",
+      "display": "Wednesday, December 1, 2027",
+      "time": "11:00 AM – 12:00 PM",
+      "location": "W.E. Upjohn, 300 S Westnedge Ave",
+      "abbr": "RIC",
+      "name": "Investment Committee of the Retirement System"
+    },
+    {
+      "date": "2027-12-02",
+      "display": "Thursday, December 2, 2027",
+      "time": "02:00 PM – 04:00 PM",
+      "location": "City of Kalamazoo Stockbridge Facility, 415 E Stockbridge Ave",
+      "abbr": "TRE",
+      "name": "Tree Committee"
     },
     {
       "date": "2027-12-07",

@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//City of Kalamazoo Boards & Commissions//EN
+X-WR-CALNAME:Investment Committee of the Retirement System
+X-WR-CALDESC:Public meetings of all City of Kalamazoo boards and commissions
+BEGIN:VTIMEZONE
+TZID:America/Detroit
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYDAY=2SU;BYMONTH=3
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYDAY=1SU;BYMONTH=11
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:RIC-2027-02-24@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270224T110000
+DTEND;TZID=America/Detroit:20270224T120000
+SUMMARY:Investment Committee of the Retirement System — City of Kalamazoo
+LOCATION:W.E. Upjohn, 300 S Westnedge Ave
+END:VEVENT
+BEGIN:VEVENT
+UID:RIC-2027-05-26@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270526T110000
+DTEND;TZID=America/Detroit:20270526T120000
+SUMMARY:Investment Committee of the Retirement System — City of Kalamazoo
+LOCATION:W.E. Upjohn, 300 S Westnedge Ave
+END:VEVENT
+BEGIN:VEVENT
+UID:RIC-2027-08-25@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270825T110000
+DTEND;TZID=America/Detroit:20270825T120000
+SUMMARY:Investment Committee of the Retirement System — City of Kalamazoo
+LOCATION:W.E. Upjohn, 300 S Westnedge Ave
+END:VEVENT
+BEGIN:VEVENT
+UID:RIC-2027-12-01@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20271201T110000
+DTEND;TZID=America/Detroit:20271201T120000
+SUMMARY:Investment Committee of the Retirement System — City of Kalamazoo
+LOCATION:W.E. Upjohn, 300 S Westnedge Ave
+END:VEVENT
+END:VCALENDAR

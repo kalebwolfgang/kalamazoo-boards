@@ -1,10 +1,66 @@
 {
   "last_updated": "2026-12-31",
   "metadata": {
-    "time": "2:00 PM – 4:00 PM",
+    "time": "02:00 PM – 04:00 PM",
     "location": "City of Kalamazoo Stockbridge Facility, 415 E Stockbridge Ave"
   },
-  "upcoming_meetings": [],
+  "upcoming_meetings": [
+    {
+      "date": "2027-02-04",
+      "display": "Thursday, February 4, 2027",
+      "time": "02:00 PM – 04:00 PM"
+    },
+    {
+      "date": "2027-03-04",
+      "display": "Thursday, March 4, 2027",
+      "time": "02:00 PM – 04:00 PM"
+    },
+    {
+      "date": "2027-04-01",
+      "display": "Thursday, April 1, 2027",
+      "time": "02:00 PM – 04:00 PM"
+    },
+    {
+      "date": "2027-05-06",
+      "display": "Thursday, May 6, 2027",
+      "time": "02:00 PM – 04:00 PM"
+    },
+    {
+      "date": "2027-06-03",
+      "display": "Thursday, June 3, 2027",
+      "time": "02:00 PM – 04:00 PM"
+    },
+    {
+      "date": "2027-07-01",
+      "display": "Thursday, July 1, 2027",
+      "time": "02:00 PM – 04:00 PM"
+    },
+    {
+      "date": "2027-08-05",
+      "display": "Thursday, August 5, 2027",
+      "time": "02:00 PM – 04:00 PM"
+    },
+    {
+      "date": "2027-09-02",
+      "display": "Thursday, September 2, 2027",
+      "time": "02:00 PM – 04:00 PM"
+    },
+    {
+      "date": "2027-10-07",
+      "display": "Thursday, October 7, 2027",
+      "time": "02:00 PM – 04:00 PM"
+    },
+    {
+      "date": "2027-11-04",
+      "display": "Thursday, November 4, 2027",
+      "time": "02:00 PM – 04:00 PM"
+    },
+    {
+      "date": "2027-12-02",
+      "display": "Thursday, December 2, 2027",
+      "time": "02:00 PM – 04:00 PM"
+    }
+  ],
   "meetings": [
     {
       "date": "2026-12-03",
