@@ -55,4 +55,11 @@ DTEND;TZID=America/Detroit:20270520T093000
 SUMMARY:Brownfield Redevelopment Authority Board — City of Kalamazoo
 LOCATION:Community Planning & Economic Development Offices, 150 E Crosstown Pkwy
 END:VEVENT
+BEGIN:VEVENT
+UID:BRA-2027-06-17@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270617T074500
+DTEND;TZID=America/Detroit:20270617T093000
+SUMMARY:Brownfield Redevelopment Authority Board — City of Kalamazoo
+LOCATION:Community Planning & Economic Development Offices, 150 E Crosstown Pkwy
+END:VEVENT
 END:VCALENDAR

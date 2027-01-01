@@ -1,10 +1,26 @@
 {
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "notices": [
+    {
+      "url": "/Government/Boards-Commissions/Special-Meeting-Notices/Tree-Committee-January-7-Meeting-Cancelled",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "stillPosted": true,
+      "text": "Tree Committee January 7 Meeting Cancelled The meeting of the Tree Committee scheduled for Thursday, January 7, 2027, at 2:00 p.m. in the Main Conference Room at Public Services, 415 Stockbridge Avenue, has been CANCELLED due to the lack of agenda items.",
+      "boards": [
+        "TRE"
+      ],
+      "actions": [
+        {
+          "action": "cancelled",
+          "date": "2027-01-07"
+        }
+      ]
+    },
     {
       "url": "/Government/Boards-Commissions/Special-Meeting-Notices/FFE-Board-of-Directors-Special-Meeting",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "stillPosted": true,
       "text": "FFE Board of Directors Special Meeting The Foundation for Excellence - Board of Directors will meet in special session on Tuesday, January 5, 2027, at 3:00 p.m. This meeting will take place at the City of Kalamazoo Crosstown Center 150 E. Crosstown Parkway, Kalamazoo, MI 49007. The purpose of the meeting is to vote to approve designated signers.",
       "boards": [],
@@ -20,7 +36,7 @@
     {
       "url": "/Government/Boards-Commissions/Special-Meeting-Notices/Planning-Commission-January-7-Meeting-Cancelled",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "stillPosted": true,
       "text": "Planning Commission January 7 Meeting Cancelled The meeting of the Planning Commission scheduled for Thursday, January 7, 2027 at 7:00 p.m. in City Commission Chambers at City Hall, 241 W. South Street, has been CANCELLED due to the lack of agenda items.",
       "boards": [

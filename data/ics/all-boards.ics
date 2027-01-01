@@ -36,6 +36,14 @@ SUMMARY:Planning Commission — City of Kalamazoo
 LOCATION:City Hall, 241 W South St
 END:VEVENT
 BEGIN:VEVENT
+UID:TRE-2027-01-07@kalamazoocity-boards
+STATUS:CANCELLED
+DTSTART;TZID=America/Detroit:20270107T140000
+DTEND;TZID=America/Detroit:20270107T160000
+SUMMARY:Tree Committee — City of Kalamazoo
+LOCATION:City of Kalamazoo Stockbridge Facility, 415 E Stockbridge Ave
+END:VEVENT
+BEGIN:VEVENT
 UID:CPSRAB-2027-01-12@kalamazoocity-boards
 DTSTART;TZID=America/Detroit:20270112T180000
 DTEND;TZID=America/Detroit:20270112T200000
@@ -489,6 +497,20 @@ DTSTART;TZID=America/Detroit:20270615T170000
 DTEND;TZID=America/Detroit:20270615T190000
 SUMMARY:Historic District Commission — City of Kalamazoo
 LOCATION:City Commission Chambers, City Hall Second Floor, 241 W South St
+END:VEVENT
+BEGIN:VEVENT
+UID:BRA-2027-06-17@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270617T074500
+DTEND;TZID=America/Detroit:20270617T093000
+SUMMARY:Brownfield Redevelopment Authority Board — City of Kalamazoo
+LOCATION:Community Planning & Economic Development Offices, 150 E Crosstown Pkwy
+END:VEVENT
+BEGIN:VEVENT
+UID:EDC-2027-06-17@kalamazoocity-boards
+DTSTART;TZID=America/Detroit:20270617T074500
+DTEND;TZID=America/Detroit:20270617T093000
+SUMMARY:Economic Development Corporation Board — City of Kalamazoo
+LOCATION:Community Planning & Economic Development Offices, 150 E Crosstown Pkwy
 END:VEVENT
 BEGIN:VEVENT
 UID:NCBDA-2027-06-17@kalamazoocity-boards

@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-31T20:50:13.114096+00:00",
-  "runId": "ffca9510",
+  "timestamp": "2027-01-01T09:10:47.768395+00:00",
+  "runId": "6acb68ac",
   "validationPassed": true,
   "changes": [
     {
@@ -11,7 +11,7 @@
     {
       "board": "bra",
       "meetings": 51,
-      "upcoming": 5
+      "upcoming": 6
     },
     {
       "board": "cpsrab",
@@ -31,7 +31,7 @@
     {
       "board": "edc",
       "meetings": 48,
-      "upcoming": 5
+      "upcoming": 6
     },
     {
       "board": "ec",
@@ -106,7 +106,7 @@
     {
       "board": "tre",
       "meetings": 10,
-      "upcoming": 11
+      "upcoming": 12
     },
     {
       "board": "bba",
